@@ -9,5 +9,8 @@ export const config = {
   JWT_EXPIRES_IN: process.env.JWT_EXPIRES_IN || '7d',
   GEMINI_API_KEY: process.env.GEMINI_API_KEY || '',
   BASE_URL: process.env.BASE_URL || 'http://localhost:5001',
-  CLIENT_URL: process.env.CLIENT_URL || 'http://localhost:5173'
+  CLIENT_URL: process.env.CLIENT_URL || 'http://localhost:5173',
+  SUPABASE_URL: process.env.SUPABASE_URL || '',
+  SUPABASE_ANON_KEY: process.env.SUPABASE_ANON_KEY || '',
+  SUPABASE_SERVICE_ROLE_KEY: process.env.SUPABASE_SERVICE_ROLE_KEY || ''
 };

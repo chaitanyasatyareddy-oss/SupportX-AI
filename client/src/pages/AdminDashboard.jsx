@@ -19,7 +19,11 @@ import {
   AlertCircle,
   Clock,
   Sparkles,
-  ShoppingBag
+  ShoppingBag,
+  Database,
+  RefreshCw,
+  ExternalLink,
+  Copy
 } from 'lucide-react';
 
 const AdminDashboard = () => {
@@ -31,6 +35,17 @@ const AdminDashboard = () => {
   const [agentLogs, setAgentLogs] = useState([]);
   const [settings, setSettings] = useState(null);
   const [loading, setLoading] = useState(true);
+
+  // Supabase Integration State
+  const [supabaseStatus, setSupabaseStatus] = useState(null);
+  const [supabaseConfig, setSupabaseConfig] = useState({
+    supabaseUrl: '',
+    supabaseAnonKey: '',
+    supabaseServiceRoleKey: ''
+  });
+  const [testingSupabase, setTestingSupabase] = useState(false);
+  const [syncingSupabase, setSyncingSupabase] = useState(false);
+  const [supabaseNotice, setSupabaseNotice] = useState(null);
 
   // New Product Modal State
   const [showProductModal, setShowProductModal] = useState(false);
@@ -70,11 +85,99 @@ const AdminDashboard = () => {
       } else if (activeTab === 'settings') {
         const res = await api.get('/admin/settings');
         if (res.data.success) setSettings(res.data.settings);
+      } else if (activeTab === 'supabase') {
+        await fetchSupabaseStatus();
       }
     } catch (err) {
       console.error('Error loading admin data:', err);
     } finally {
       setLoading(false);
+    }
+  };
+
+  const fetchSupabaseStatus = async () => {
+    try {
+      const res = await api.get('/supabase/status');
+      if (res.data) {
+        setSupabaseStatus(res.data);
+        if (res.data.url) {
+          setSupabaseConfig(prev => ({ ...prev, supabaseUrl: res.data.url }));
+        }
+      }
+    } catch (err) {
+      console.error('Error fetching Supabase status:', err);
+    }
+  };
+
+  const handleTestSupabase = async () => {
+    setTestingSupabase(true);
+    setSupabaseNotice(null);
+    try {
+      const res = await api.post('/supabase/test', {
+        supabaseUrl: supabaseConfig.supabaseUrl,
+        supabaseKey: supabaseConfig.supabaseServiceRoleKey || supabaseConfig.supabaseAnonKey
+      });
+      setSupabaseNotice({
+        type: res.data.connected ? 'success' : 'error',
+        message: res.data.message
+      });
+      fetchSupabaseStatus();
+    } catch (err) {
+      setSupabaseNotice({
+        type: 'error',
+        message: err.response?.data?.message || err.message
+      });
+    } finally {
+      setTestingSupabase(false);
+    }
+  };
+
+  const handleSaveSupabaseConfig = async (e) => {
+    e.preventDefault();
+    setTestingSupabase(true);
+    setSupabaseNotice(null);
+    try {
+      const res = await api.post('/supabase/config', supabaseConfig);
+      if (res.data.success) {
+        setSupabaseNotice({
+          type: 'success',
+          message: 'Supabase configuration saved and updated successfully!'
+        });
+        await fetchSupabaseStatus();
+      }
+    } catch (err) {
+      setSupabaseNotice({
+        type: 'error',
+        message: err.response?.data?.message || err.message
+      });
+    } finally {
+      setTestingSupabase(false);
+    }
+  };
+
+  const handleSyncSupabase = async () => {
+    setSyncingSupabase(true);
+    setSupabaseNotice(null);
+    try {
+      const res = await api.post('/supabase/sync');
+      if (res.data.success) {
+        setSupabaseNotice({
+          type: 'success',
+          message: `Synced ${res.data.data.products} products, ${res.data.data.orders} orders, ${res.data.data.faqs} FAQs, and ${res.data.data.tickets} tickets to Supabase!`
+        });
+      } else {
+        setSupabaseNotice({
+          type: 'error',
+          message: `Partial sync: ${res.data.data.errors?.join(', ') || 'Unknown sync error'}`
+        });
+      }
+    } catch (err) {
+      setSupabaseNotice({
+        type: 'error',
+        message: err.response?.data?.message || err.message
+      });
+    } finally {
+      setSyncingSupabase(false);
     }
   };
 
@@ -177,6 +280,15 @@ const AdminDashboard = () => {
               }`}
             >
               Settings
+            </button>
+            <button
+              onClick={() => setActiveTab('supabase')}
+              className={`px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center space-x-1.5 ${
+                activeTab === 'supabase' ? 'bg-emerald-600 text-white shadow-sm' : 'text-emerald-400 hover:text-white'
+              }`}
+            >
+              <Database className="w-3.5 h-3.5" />
+              <span>Supabase Cloud</span>
             </button>
           </div>
         </div>
@@ -449,7 +561,190 @@ const AdminDashboard = () => {
           </div>
         )}
 
-        {/* Add Product Modal */}
+        {/* Tab 7: Supabase Cloud Database & Storage */}
+        {activeTab === 'supabase' && (
+          <div className="space-y-6">
+            {/* Supabase Notice Banner */}
+            {supabaseNotice && (
+              <div className={`p-4 rounded-xl border flex items-center justify-between text-xs font-medium ${
+                supabaseNotice.type === 'success' 
+                  ? 'bg-emerald-950/40 border-emerald-800 text-emerald-300' 
+                  : 'bg-rose-950/40 border-rose-800 text-rose-300'
+              }`}>
+                <div className="flex items-center space-x-2">
+                  {supabaseNotice.type === 'success' ? <CheckCircle2 className="w-4 h-4 text-emerald-400" /> : <AlertCircle className="w-4 h-4 text-rose-400" />}
+                  <span>{supabaseNotice.message}</span>
+                </div>
+                <button onClick={() => setSupabaseNotice(null)} className="opacity-60 hover:opacity-100">✕</button>
+              </div>
+            )}
+
+            {/* Header & Status Card */}
+            <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+              <div className="flex items-center space-x-4">
+                <div className="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 shadow-inner">
+                  <Database className="w-6 h-6" />
+                </div>
+                <div>
+                  <div className="flex items-center space-x-2.5">
+                    <h3 className="font-bold text-lg text-white">Supabase Cloud Database & Storage Engine</h3>
+                    {supabaseStatus?.connected ? (
+                      <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse mr-1.5"></span>
+                        Connected
+                      </span>
+                    ) : supabaseStatus?.configured ? (
+                      <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-500/10 text-amber-400 border border-amber-500/20">
+                        Configured
+                      </span>
+                    ) : (
+                      <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-800 text-slate-400 border border-slate-700">
+                        Awaiting Setup
+                      </span>
+                    )}
+                  </div>
+                  <p className="text-xs text-slate-400 mt-1">
+                    Connect SupportX AI with Supabase PostgreSQL for real-time customer data, order syncing, and multi-agent logging.
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-center space-x-3">
+                <button
+                  type="button"
+                  onClick={fetchSupabaseStatus}
+                  className="px-3 py-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 rounded-xl text-xs font-semibold text-slate-300 flex items-center space-x-1.5 transition"
+                >
+                  <RefreshCw className="w-3.5 h-3.5" />
+                  <span>Refresh</span>
+                </button>
+                <a
+                  href="https://supabase.com/dashboard"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="px-4 py-2 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-xs font-bold flex items-center space-x-1.5 transition shadow-sm"
+                >
+                  <span>Open Supabase</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              </div>
+            </div>
+
+            {/* Two-Column Grid */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              
+              {/* Credentials Configuration */}
+              <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4">
+                <h4 className="font-bold text-sm text-white flex items-center space-x-2">
+                  <Sliders className="w-4 h-4 text-emerald-400" />
+                  <span>Connection Credentials</span>
+                </h4>
+                <p className="text-xs text-slate-400">
+                  Enter your Supabase project credentials. These are securely saved to <code className="text-emerald-400">server/.env</code>.
+                </p>
+
+                <form onSubmit={handleSaveSupabaseConfig} className="space-y-3.5 text-xs">
+                  <div>
+                    <label className="block text-slate-300 mb-1 font-semibold">Supabase Project URL</label>
+                    <input
+                      type="url"
+                      placeholder="https://xyzcompany.supabase.co"
+                      value={supabaseConfig.supabaseUrl}
+                      onChange={(e) => setSupabaseConfig({ ...supabaseConfig, supabaseUrl: e.target.value })}
+                      required
+                      className="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2 text-white font-mono text-xs focus:border-emerald-500 focus:outline-none"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-slate-300 mb-1 font-semibold">Anon / Public API Key</label>
+                    <input
+                      type="password"
+                      placeholder="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+                      value={supabaseConfig.supabaseAnonKey}
+                      onChange={(e) => setSupabaseConfig({ ...supabaseConfig, supabaseAnonKey: e.target.value })}
+                      required
+                      className="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2 text-white font-mono text-xs focus:border-emerald-500 focus:outline-none"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-slate-300 mb-1 font-semibold">
+                      Service Role Key <span className="text-slate-500 font-normal">(Optional, for admin sync)</span>
+                    </label>
+                    <input
+                      type="password"
+                      placeholder="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+                      value={supabaseConfig.supabaseServiceRoleKey}
+                      onChange={(e) => setSupabaseConfig({ ...supabaseConfig, supabaseServiceRoleKey: e.target.value })}
+                      className="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2 text-white font-mono text-xs focus:border-emerald-500 focus:outline-none"
+                    />
+                  </div>
+
+                  <div className="flex items-center space-x-3 pt-2">
+                    <button
+                      type="button"
+                      disabled={testingSupabase || !supabaseConfig.supabaseUrl}
+                      onClick={handleTestSupabase}
+                      className="flex-1 py-2.5 bg-slate-800 hover:bg-slate-700 disabled:opacity-50 text-slate-200 border border-slate-700 rounded-xl font-bold transition flex items-center justify-center space-x-1.5"
+                    >
+                      {testingSupabase ? <RefreshCw className="w-3.5 h-3.5 animate-spin" /> : null}
+                      <span>Test Connection</span>
+                    </button>
+                    <button
+                      type="submit"
+                      disabled={testingSupabase}
+                      className="flex-1 py-2.5 bg-emerald-600 hover:bg-emerald-500 disabled:opacity-50 text-white rounded-xl font-bold transition shadow-md"
+                    >
+                      Save Configuration
+                    </button>
+                  </div>
+                </form>
+              </div>
+
+              {/* Data Sync & Schema Guide */}
+              <div className="space-y-6">
+                
+                {/* 1-Click Sync Card */}
+                <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4">
+                  <h4 className="font-bold text-sm text-white flex items-center space-x-2">
+                    <Sparkles className="w-4 h-4 text-emerald-400" />
+                    <span>Synchronize SupportX Dataset</span>
+                  </h4>
+                  <p className="text-xs text-slate-400">
+                    Push all local products, orders, FAQs, and support tickets directly into Supabase PostgreSQL tables in one click.
+                  </p>
+                  <button
+                    type="button"
+                    disabled={syncingSupabase}
+                    onClick={handleSyncSupabase}
+                    className="w-full py-3 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 disabled:opacity-50 text-white rounded-xl font-bold transition shadow-lg flex items-center justify-center space-x-2 text-xs"
+                  >
+                    {syncingSupabase ? <RefreshCw className="w-4 h-4 animate-spin" /> : <Database className="w-4 h-4" />}
+                    <span>{syncingSupabase ? 'Synchronizing SupportX Dataset...' : 'Sync SupportX Data to Supabase'}</span>
+                  </button>
+                </div>
+
+                {/* SQL Schema Instructions */}
+                <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-3">
+                  <h4 className="font-bold text-sm text-white flex items-center space-x-2">
+                    <Copy className="w-4 h-4 text-emerald-400" />
+                    <span>SQL Schema Migration Script</span>
+                  </h4>
+                  <p className="text-xs text-slate-400">
+                    Your project includes <code className="text-emerald-400 font-mono">supabase_schema.sql</code> with table DDLs, indexes, RLS policies, and initial seed statements.
+                  </p>
+                  <div className="p-3 bg-slate-950 border border-slate-800 rounded-xl text-[11px] font-mono text-slate-400">
+                    1. Open Supabase Dashboard → SQL Editor<br/>
+                    2. Paste the contents of <span className="text-emerald-300">supabase_schema.sql</span><br/>
+                    3. Click "Run" to instantiate all 7 core tables & seed records!
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        )}
         {showProductModal && (
           <div className="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 flex items-center justify-center p-4">
             <div className="bg-slate-900 border border-slate-800 rounded-2xl max-w-md w-full p-6 space-y-4 shadow-2xl">
