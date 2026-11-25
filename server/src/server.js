@@ -35,6 +35,18 @@ if (config.NODE_ENV !== 'test') {
   app.use(morgan('dev'));
 }
 
+// Serverless lazy DB initialization for Vercel / serverless runtimes
+let dbInitPromise = null;
+app.use(async (req, res, next) => {
+  if (!dbInitPromise) {
+    dbInitPromise = connectDB().catch(err => {
+      console.warn('DB initialization notice:', err.message);
+    });
+  }
+  await dbInitPromise;
+  next();
+});
+
 // Static folder for uploaded files
 const uploadsPath = path.resolve('uploads');
 app.use('/uploads', express.static(uploadsPath));
