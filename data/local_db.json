@@ -1,0 +1,3016 @@
+{
+  "users": [
+    {
+      "_id": "6b067acbfea0e924ae26b5ec",
+      "name": "Alex Chen",
+      "email": "customer@supportx.ai",
+      "password": "$2b$10$8qKmVMTcvyMFzcAkLwjHAenM5uZ/1z7ud2LZf4g6MHv6oLMobBP3O",
+      "phone": "+1 (555) 234-5678",
+      "role": "customer",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+      "department": "Customer",
+      "createdAt": "2026-11-25T06:06:03.945Z",
+      "updatedAt": "2026-11-25T06:06:03.945Z",
+      "isActive": true
+    },
+    {
+      "_id": "6b067accdf9e8503c80cf55e",
+      "name": "Sarah Miller",
+      "email": "sarah.miller@example.com",
+      "password": "$2b$10$fLFIa/sJlw5CA8O34jwJqeeTPe5PVvBwbNAXstem0KlVE9CWIv7Ma",
+      "phone": "+1 (555) 876-5432",
+      "role": "customer",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "department": "Customer",
+      "createdAt": "2026-11-25T06:06:04.139Z",
+      "updatedAt": "2026-11-25T06:06:04.139Z",
+      "isActive": true
+    },
+    {
+      "_id": "6b067accc46ff02d7f9e184c",
+      "name": "Jessica Taylor",
+      "email": "agent@supportx.ai",
+      "password": "$2b$10$.1nRFamUhHQr1LY4QwTE6eKWtmpnVMoBWeZVsTvyg5szeTCUymBr2",
+      "phone": "+1 (555) 432-1098",
+      "role": "agent",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150",
+      "department": "Tier 1 Support & Orders",
+      "assignedTicketsCount": 2,
+      "createdAt": "2026-11-25T06:06:04.315Z",
+      "updatedAt": "2026-11-25T06:06:04.315Z",
+      "isActive": true
+    },
+    {
+      "_id": "6b067acc4d7f66d87b52396e",
+      "name": "Marcus Vance",
+      "email": "marcus.agent@supportx.ai",
+      "password": "$2b$10$GKGrEm80KmUwOcj2Xy9p6e4g56DIuerPolgh.1P20paHtH1Ems6C.",
+      "phone": "+1 (555) 654-3210",
+      "role": "agent",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "department": "Technical & Escalations",
+      "assignedTicketsCount": 1,
+      "createdAt": "2026-11-25T06:06:04.480Z",
+      "updatedAt": "2026-11-25T06:06:04.480Z",
+      "isActive": true
+    },
+    {
+      "_id": "6b067acca62c1ce1ab75a14b",
+      "name": "Elena Rostova",
+      "email": "admin@supportx.ai",
+      "password": "$2b$10$xxn9Pl/Kjo6pU1HPXv98KOetg7tPsOK9PzdOZ8fLLyYY4UUJBznzS",
+      "phone": "+1 (555) 901-2345",
+      "role": "admin",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150",
+      "department": "Executive Operations",
+      "createdAt": "2026-11-25T06:06:04.640Z",
+      "updatedAt": "2026-11-25T06:06:04.640Z",
+      "isActive": true
+    }
+  ],
+  "products": [
+    {
+      "_id": "6b067acc929e32b82386fa12",
+      "name": "Apex Pro Wireless Noise-Cancelling Headphones",
+      "slug": "apex-pro-wireless-headphones",
+      "category": "Audio",
+      "description": "Industry-leading hybrid active noise cancellation with 40-hour battery life, ultra-plush memory foam cushions, and Hi-Res spatial audio.",
+      "price": 249.99,
+      "discountPrice": 199.99,
+      "stockQuantity": 45,
+      "rating": 4.8,
+      "numReviews": 320,
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=500"
+      ],
+      "tags": [
+        "audio",
+        "wireless",
+        "noise-cancelling",
+        "bluetooth",
+        "headphones"
+      ],
+      "specs": {
+        "Battery": "40 Hours",
+        "ANC": "Active Hybrid",
+        "Bluetooth": "5.3",
+        "Weight": "250g"
+      },
+      "sku": "APX-HD-01",
+      "createdAt": "2026-11-25T06:06:04.790Z",
+      "updatedAt": "2026-11-25T06:06:04.790Z"
+    },
+    {
+      "_id": "6b067acc7fc4e0b6559d100f",
+      "name": "SonicPulse True Wireless Earbuds",
+      "slug": "sonicpulse-wireless-earbuds",
+      "category": "Audio",
+      "description": "Compact IPX7 waterproof wireless earbuds featuring deep bass response, dual beamforming mics for crystal-clear calls, and wireless charging case.",
+      "price": 89.99,
+      "discountPrice": 69.99,
+      "stockQuantity": 80,
+      "rating": 4.6,
+      "numReviews": 185,
+      "images": [
+        "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500"
+      ],
+      "tags": [
+        "audio",
+        "earbuds",
+        "waterproof",
+        "wireless"
+      ],
+      "specs": {
+        "Waterproof": "IPX7",
+        "Playtime": "32 Hours with Case",
+        "Bluetooth": "5.2"
+      },
+      "sku": "SP-EB-02",
+      "createdAt": "2026-11-25T06:06:04.790Z",
+      "updatedAt": "2026-11-25T06:06:04.790Z"
+    },
+    {
+      "_id": "6b067acc3527794fb11b578d",
+      "name": "Quantum Phone 15 Pro Max",
+      "slug": "quantum-phone-15-pro-max",
+      "category": "Smartphones",
+      "description": "Flagship smartphone featuring 6.8-inch Dynamic AMOLED 120Hz display, titanium chassis, 200MP periscope camera system, and all-day battery.",
+      "price": 1099.99,
+      "discountPrice": 999.99,
+      "stockQuantity": 25,
+      "rating": 4.9,
+      "numReviews": 450,
+      "images": [
+        "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500",
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500"
+      ],
+      "tags": [
+        "phone",
+        "smartphone",
+        "flagship",
+        "5g",
+        "amoled"
+      ],
+      "specs": {
+        "Screen": "6.8\" AMOLED",
+        "Processor": "Octa-Core 3.4GHz",
+        "Storage": "256GB",
+        "Camera": "200MP"
+      },
+      "sku": "QNT-PH-15",
+      "createdAt": "2026-11-25T06:06:04.790Z",
+      "updatedAt": "2026-11-25T06:06:04.790Z"
+    },
+    {
+      "_id": "6b067acc681a5fd9f248566a",
+      "name": "NovaLite 5G Smartphone",
+      "slug": "novalite-5g-smartphone",
+      "category": "Smartphones",
+      "description": "Mid-range performance powerhouse with 5G connectivity, 64MP AI triple camera, 5000mAh battery, and 67W Turbo charging.",
+      "price": 399.99,
+      "discountPrice": 349.99,
+      "stockQuantity": 60,
+      "rating": 4.5,
+      "numReviews": 92,
+      "images": [
+        "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=500"
+      ],
+      "tags": [
+        "phone",
+        "budget",
+        "5g",
+        "android"
+      ],
+      "specs": {
+        "Battery": "5000mAh",
+        "Charging": "67W Turbo",
+        "Storage": "128GB"
+      },
+      "sku": "NV-LT-5G",
+      "createdAt": "2026-11-25T06:06:04.790Z",
+      "updatedAt": "2026-11-25T06:06:04.790Z"
+    },
+    {
+      "_id": "6b067accd8cf0bcca5a73628",
+      "name": "UltraBook Pro 16\" M3 Laptop",
+      "slug": "ultrabook-pro-16-m3",
+      "category": "Laptops",
+      "description": "High-performance laptop engineered for creators and engineers. Liquid Retina XDR display, 36GB unified memory, and 22 hours of battery endurance.",
+      "price": 1799.99,
+      "discountPrice": 1649.99,
+      "stockQuantity": 18,
+      "rating": 4.9,
+      "numReviews": 210,
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500"
+      ],
+      "tags": [
+        "laptop",
+        "macbook",
+        "workstation",
+        "creator"
+      ],
+      "specs": {
+        "RAM": "36GB Unified",
+        "Storage": "1TB SSD",
+        "Display": "16.2\" Mini-LED"
+      },
+      "sku": "UB-PRO-16",
+      "createdAt": "2026-11-25T06:06:04.790Z",
+      "updatedAt": "2026-11-25T06:06:04.790Z"
+    },
+    {
+      "_id": "6b067accee60a8eb029e9da1",
+      "name": "AeroSlim 14\" Portable Laptop",
+      "slug": "aeroslim-14-portable-laptop",
+      "category": "Laptops",
+      "description": "Featherlight 1.1kg ultrabook with Intel Core Ultra 7, 14-inch OLED touch display, and 16GB LPDDR5X RAM for seamless everyday multitasking.",
+      "price": 849.99,
+      "discountPrice": 799.99,
+      "stockQuantity": 32,
+      "rating": 4.7,
+      "numReviews": 78,
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500"
+      ],
+      "tags": [
+        "laptop",
+        "ultrabook",
+        "lightweight",
+        "travel"
+      ],
+      "specs": {
+        "Weight": "1.1kg",
+        "Display": "14\" OLED Touch",
+        "Battery": "14 Hours"
+      },
+      "sku": "AS-14-SL",
+      "createdAt": "2026-11-25T06:06:04.790Z",
+      "updatedAt": "2026-11-25T06:06:04.790Z"
+    },
+    {
+      "_id": "6b067acce4436b2f2e355601",
+      "name": "PulseFit Horizon Smartwatch",
+      "slug": "pulsefit-horizon-smartwatch",
+      "category": "Wearables",
+      "description": "Sleek aluminum smartwatch with continuous ECG, blood oxygen tracking, sleep stage analysis, GPS fitness tracking, and 7-day battery.",
+      "price": 199.99,
+      "discountPrice": 159.99,
+      "stockQuantity": 50,
+      "rating": 4.7,
+      "numReviews": 142,
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+      ],
+      "tags": [
+        "wearable",
+        "smartwatch",
+        "fitness",
+        "health"
+      ],
+      "specs": {
+        "Sensors": "ECG + SpO2",
+        "Battery": "7 Days",
+        "WaterResistance": "50M"
+      },
+      "sku": "PF-HZ-01",
+      "createdAt": "2026-11-25T06:06:04.790Z",
+      "updatedAt": "2026-11-25T06:06:04.790Z"
+    },
+    {
+      "_id": "6b067acca877c9f5b502da41",
+      "name": "HyperCharge 100W GaN Fast Charger",
+      "slug": "hypercharge-100w-gan-charger",
+      "category": "Accessories",
+      "description": "Multi-port GaN III wall charger with 3x USB-C and 1x USB-A ports. Powers a laptop, phone, and tablet simultaneously at peak speeds.",
+      "price": 49.99,
+      "discountPrice": 39.99,
+      "stockQuantity": 120,
+      "rating": 4.9,
+      "numReviews": 310,
+      "images": [
+        "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=500"
+      ],
+      "tags": [
+        "charger",
+        "gan",
+        "fast-charge",
+        "usb-c",
+        "power"
+      ],
+      "specs": {
+        "Output": "100W Total",
+        "Ports": "3x USB-C, 1x USB-A",
+        "Technology": "GaN III"
+      },
+      "sku": "HC-100-GAN",
+      "createdAt": "2026-11-25T06:06:04.790Z",
+      "updatedAt": "2026-11-25T06:06:04.790Z"
+    }
+  ],
+  "orders": [
+    {
+      "_id": "6b067acc78ea7d35b085b86e",
+      "orderNumber": "ORD-89421",
+      "customer": "6b067acbfea0e924ae26b5ec",
+      "items": [
+        {
+          "product": "6b067acc929e32b82386fa12",
+          "name": "Apex Pro Wireless Noise-Cancelling Headphones",
+          "price": 199.99,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+          "sku": "APX-HD-01"
+        },
+        {
+          "product": "6b067acca877c9f5b502da41",
+          "name": "HyperCharge 100W GaN Fast Charger",
+          "price": 39.99,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=500",
+          "sku": "HC-100-GAN"
+        }
+      ],
+      "totalAmount": 239.98,
+      "shippingAddress": {
+        "street": "742 Evergreen Terrace",
+        "city": "Springfield",
+        "state": "OR",
+        "zipCode": "97477",
+        "country": "USA"
+      },
+      "paymentMethod": "credit_card",
+      "paymentStatus": "paid",
+      "orderStatus": "shipped",
+      "trackingNumber": "FDX-994821034",
+      "carrier": "FedEx",
+      "estimatedDelivery": "2026-11-26T06:06:04.818Z",
+      "statusTimeline": [
+        {
+          "status": "processing",
+          "timestamp": "2026-11-23T06:06:04.818Z",
+          "note": "Order placed & payment verified"
+        },
+        {
+          "status": "shipped",
+          "timestamp": "2026-11-24T18:06:04.818Z",
+          "note": "Package dispatched via FedEx Express Hub"
+        }
+      ],
+      "createdAt": "2026-11-23T06:06:04.818Z",
+      "updatedAt": "2026-11-25T06:06:04.818Z"
+    },
+    {
+      "_id": "6b067acc8ee4a5cc8b249b16",
+      "orderNumber": "ORD-73105",
+      "customer": "6b067acbfea0e924ae26b5ec",
+      "items": [
+        {
+          "product": "6b067acc3527794fb11b578d",
+          "name": "Quantum Phone 15 Pro Max",
+          "price": 999.99,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500",
+          "sku": "QNT-PH-15"
+        }
+      ],
+      "totalAmount": 999.99,
+      "shippingAddress": {
+        "street": "742 Evergreen Terrace",
+        "city": "Springfield",
+        "state": "OR",
+        "zipCode": "97477",
+        "country": "USA"
+      },
+      "paymentMethod": "apple_pay",
+      "paymentStatus": "paid",
+      "orderStatus": "out_for_delivery",
+      "trackingNumber": "UPS-102948192",
+      "carrier": "UPS",
+      "estimatedDelivery": "2026-11-25T06:06:04.818Z",
+      "statusTimeline": [
+        {
+          "status": "processing",
+          "timestamp": "2026-11-21T06:06:04.818Z",
+          "note": "Order placed & payment authorized"
+        },
+        {
+          "status": "shipped",
+          "timestamp": "2026-11-23T06:06:04.818Z",
+          "note": "Departed sorting facility"
+        },
+        {
+          "status": "out_for_delivery",
+          "timestamp": "2026-11-25T06:06:04.818Z",
+          "note": "Out for delivery on courier vehicle"
+        }
+      ],
+      "createdAt": "2026-11-21T06:06:04.818Z",
+      "updatedAt": "2026-11-25T06:06:04.843Z"
+    },
+    {
+      "_id": "6b067acc40418001028088f0",
+      "orderNumber": "ORD-51920",
+      "customer": "6b067acbfea0e924ae26b5ec",
+      "items": [
+        {
+          "product": "6b067acc7fc4e0b6559d100f",
+          "name": "SonicPulse True Wireless Earbuds",
+          "price": 69.99,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500",
+          "sku": "SP-EB-02"
+        }
+      ],
+      "totalAmount": 69.99,
+      "shippingAddress": {
+        "street": "742 Evergreen Terrace",
+        "city": "Springfield",
+        "state": "OR",
+        "zipCode": "97477",
+        "country": "USA"
+      },
+      "paymentMethod": "credit_card",
+      "paymentStatus": "paid",
+      "orderStatus": "delivered",
+      "trackingNumber": "DHL-481029481",
+      "carrier": "DHL",
+      "actualDelivery": "2026-11-23T06:06:04.818Z",
+      "statusTimeline": [
+        {
+          "status": "processing",
+          "timestamp": "2026-11-19T06:06:04.818Z",
+          "note": "Order confirmed"
+        },
+        {
+          "status": "shipped",
+          "timestamp": "2026-11-21T06:06:04.818Z",
+          "note": "Dispatched via DHL Express"
+        },
+        {
+          "status": "delivered",
+          "timestamp": "2026-11-23T06:06:04.818Z",
+          "note": "Delivered at front door, signed by A. Chen"
+        }
+      ],
+      "createdAt": "2026-11-19T06:06:04.818Z",
+      "updatedAt": "2026-11-25T06:06:04.876Z"
+    }
+  ],
+  "faqs": [
+    {
+      "_id": "6b067accb753e5fa114f76c9",
+      "question": "What is your return policy?",
+      "answer": "SupportX AI offers a 30-day money-back guarantee on all eligible products from the date of confirmed delivery. Items must be in their original packaging with all included accessories and manuals.",
+      "category": "returns_refunds",
+      "keywords": [
+        "return",
+        "refund",
+        "30-day",
+        "policy",
+        "money-back",
+        "exchange",
+        "package"
+      ],
+      "officialPolicy": "Section 4.1 Returns Policy: Customers may initiate returns within thirty (30) calendar days of delivery. Prepaid return shipping labels are generated automatically upon return request approval.",
+      "createdAt": "2026-11-25T06:06:04.901Z",
+      "updatedAt": "2026-11-25T06:06:04.901Z"
+    },
+    {
+      "_id": "6b067acceb79665e01ea0221",
+      "question": "How long do refunds take to reflect in my bank account?",
+      "answer": "Once our returns inspection facility verifies the returned item (usually within 24-48 hours of arrival), your refund is released immediately. It generally reflects on your original payment card within 3 to 5 business days depending on your financial institution.",
+      "category": "returns_refunds",
+      "keywords": [
+        "refund",
+        "bank",
+        "days",
+        "credit card",
+        "timeline",
+        "money",
+        "payout"
+      ],
+      "officialPolicy": "Section 4.3 Refund Processing: Refunds are issued strictly to the original method of payment within 3-5 business days post-inspection.",
+      "createdAt": "2026-11-25T06:06:04.901Z",
+      "updatedAt": "2026-11-25T06:06:04.901Z"
+    },
+    {
+      "_id": "6b067acceccc512bbfc862ba",
+      "question": "What are your shipping rates and estimated delivery times?",
+      "answer": "We provide Standard Shipping (3-5 business days) which is completely FREE on all orders over $50 ($4.99 for orders under $50). Expedited 2-Day Shipping is available for $14.99, and Next-Day Express Delivery is $24.99.",
+      "category": "shipping_delivery",
+      "keywords": [
+        "shipping",
+        "delivery",
+        "rates",
+        "free shipping",
+        "cost",
+        "time",
+        "transit",
+        "carrier"
+      ],
+      "officialPolicy": "Section 3.1 Shipping Service Levels: Continental US orders above $50 qualify for complimentary Ground Shipping. Processing window is 24 business hours.",
+      "createdAt": "2026-11-25T06:06:04.901Z",
+      "updatedAt": "2026-11-25T06:06:04.901Z"
+    },
+    {
+      "_id": "6b067acc58396c2285d0bef1",
+      "question": "How can I track my package?",
+      "answer": "You can instantly check your real-time shipment status by asking SupportX AI: \"Where is my order ORD-89421?\" or by navigating to the Orders tab in your dashboard to view carrier tracking links.",
+      "category": "shipping_delivery",
+      "keywords": [
+        "track",
+        "tracking",
+        "package",
+        "shipment",
+        "where is",
+        "carrier",
+        "fedex",
+        "ups"
+      ],
+      "officialPolicy": "Section 3.4 Tracking Integration: Real-time telemetry is synchronized via carrier webhooks with FedEx, UPS, and DHL.",
+      "createdAt": "2026-11-25T06:06:04.901Z",
+      "updatedAt": "2026-11-25T06:06:04.901Z"
+    },
+    {
+      "_id": "6b067accaa209bc104c2aba5",
+      "question": "What warranty is included with electronics and accessories?",
+      "answer": "All electronic hardware purchased through SupportX includes an official 1-Year Limited Manufacturer Warranty covering internal hardware defects and component failures. An optional 2-Year Extended Accidental Damage Protection plan can be added during purchase.",
+      "category": "warranty",
+      "keywords": [
+        "warranty",
+        "guarantee",
+        "broken",
+        "repair",
+        "defect",
+        "1-year",
+        "hardware"
+      ],
+      "officialPolicy": "Section 7.1 Manufacturer Warranty: Hardware carries a 365-day repair or replacement warranty from invoice date for defectives.",
+      "createdAt": "2026-11-25T06:06:04.901Z",
+      "updatedAt": "2026-11-25T06:06:04.901Z"
+    },
+    {
+      "_id": "6b067acc7538925e1e386a24",
+      "question": "What payment methods do you support?",
+      "answer": "We securely accept all major credit and debit cards (Visa, MasterCard, American Express, Discover), Apple Pay, Google Pay, PayPal, and Klarna pay-in-4 interest-free installments.",
+      "category": "payments",
+      "keywords": [
+        "payment",
+        "credit card",
+        "paypal",
+        "apple pay",
+        "checkout",
+        "security",
+        "klarna"
+      ],
+      "officialPolicy": "Section 2.2 Payment Security: All transactions are encrypted via PCI-DSS Level 1 certified gateways with end-to-end tokenization.",
+      "createdAt": "2026-11-25T06:06:04.901Z",
+      "updatedAt": "2026-11-25T06:06:04.901Z"
+    }
+  ],
+  "tickets": [
+    {
+      "_id": "6b067acca186e9bb99204c0b",
+      "ticketId": "TKT-10824",
+      "customer": "6b067acbfea0e924ae26b5ec",
+      "assignedAgent": "6b067accc46ff02d7f9e184c",
+      "subject": "Inquiry regarding shipping route for ORD-89421",
+      "category": "shipping_delay",
+      "priority": "medium",
+      "status": "in_progress",
+      "orderNumber": "ORD-89421",
+      "description": "Customer asked whether FedEx delivers before 2:00 PM on the scheduled delivery day.",
+      "aiSummary": "Customer tracking ORD-89421. Carrier is FedEx with delivery estimated for tomorrow. Agent advised residential delivery hours are 9AM-8PM.",
+      "messages": [
+        {
+          "sender": "customer",
+          "senderName": "Alex Chen",
+          "text": "Hello, I see my order ORD-89421 is shipped. Can I request morning delivery before 2 PM?",
+          "timestamp": "2026-11-25T01:06:04.818Z"
+        },
+        {
+          "sender": "agent",
+          "senderName": "Jessica Taylor",
+          "text": "Hi Alex! FedEx Home Delivery delivers between 9:00 AM and 8:00 PM. While we cannot pinpoint an exact morning window, you can use FedEx Delivery Manager with tracking FDX-994821034 to set delivery preferences.",
+          "timestamp": "2026-11-25T02:06:04.818Z"
+        }
+      ],
+      "createdAt": "2026-11-25T06:06:04.937Z",
+      "updatedAt": "2026-11-25T06:06:04.937Z"
+    },
+    {
+      "_id": "6b067acc529de234b6f29278",
+      "ticketId": "TKT-20491",
+      "customer": "6b067accdf9e8503c80cf55e",
+      "assignedAgent": "6b067acc4d7f66d87b52396e",
+      "subject": "Damaged outer box on arrival",
+      "category": "damaged_item",
+      "priority": "high",
+      "status": "escalated",
+      "orderNumber": "ORD-51920",
+      "description": "Customer reported box was dented upon arrival and wants replacement assurance.",
+      "aiSummary": "ESCALATION: Customer reported box damage upon arrival. Escalated to Tier 2 specialist for priority replacement evaluation.",
+      "escalationReason": "Customer requested human inspection of replacement coverage for transit damage.",
+      "messages": [
+        {
+          "sender": "customer",
+          "senderName": "Sarah Miller",
+          "text": "The shipping box arrived heavily dented. The earbuds seem fine so far, but I want to make sure my warranty is honored if there is internal damage.",
+          "timestamp": "2026-11-25T04:06:04.818Z"
+        },
+        {
+          "sender": "system",
+          "senderName": "Human Escalation Agent",
+          "text": "Ticket escalated to Technical & Escalations team. Priority set to HIGH.",
+          "timestamp": "2026-11-25T04:06:04.818Z"
+        }
+      ],
+      "createdAt": "2026-11-25T06:06:04.966Z",
+      "updatedAt": "2026-11-25T06:06:04.966Z"
+    },
+    {
+      "_id": "6b067acce9fa2398b931dd60",
+      "ticketId": "TKT-30912",
+      "customer": "6b067acbfea0e924ae26b5ec",
+      "assignedAgent": "6b067accc46ff02d7f9e184c",
+      "subject": "USB-C compatibility question for 100W GaN charger",
+      "category": "product_inquiry",
+      "priority": "low",
+      "status": "resolved",
+      "description": "Inquiry if HyperCharge 100W works with Nintendo Switch and iPad Pro.",
+      "aiSummary": "Product compatibility verified. Device conforms to Power Delivery 3.0 PPS standards.",
+      "resolutionNotes": "Confirmed 100% compatibility with USB-PD standards. Customer satisfied.",
+      "customerSatisfaction": 5,
+      "messages": [
+        {
+          "sender": "customer",
+          "senderName": "Alex Chen",
+          "text": "Does the 100W GaN charger safely charge both my iPad Pro and Nintendo Switch dock?",
+          "timestamp": "2026-11-24T06:06:04.818Z"
+        },
+        {
+          "sender": "agent",
+          "senderName": "Jessica Taylor",
+          "text": "Yes! The HyperCharge features dynamic power allocation and supports the 15V/2.6A profile required for Nintendo Switch as well as full 30W+ fast charging for iPad Pro.",
+          "timestamp": "2026-11-24T07:06:04.818Z"
+        }
+      ],
+      "createdAt": "2026-11-25T06:06:04.992Z",
+      "updatedAt": "2026-11-25T06:06:04.992Z"
+    },
+    {
+      "_id": "6b067da0599c7e7f503ea088",
+      "ticketId": "TKT-59694",
+      "customer": "6b067acbfea0e924ae26b5ec",
+      "assignedAgent": "6b067acc4d7f66d87b52396e",
+      "subject": "Escalated: Customer encountered issue requiring human intervention: Cus...",
+      "category": "order_issue",
+      "priority": "critical",
+      "status": "escalated",
+      "orderNumber": "",
+      "description": "Customer encountered issue requiring human intervention: Customer sentiment flagged as highly frustrated/critical urgency. Conversation history preserved for seamless agent handoff.",
+      "aiSummary": "ESCALATION REASON: Customer sentiment flagged as highly frustrated/critical urgency\n\nSUMMARY: Customer encountered issue requiring human intervention: Customer sentiment flagged as highly frustrated/critical urgency. Conversation history preserved for seamless agent handoff.",
+      "escalationReason": "Customer sentiment flagged as highly frustrated/critical urgency",
+      "conversationId": "conv_1795587488106_j7vvv",
+      "messages": [
+        {
+          "sender": "system",
+          "senderName": "Escalation Agent",
+          "text": "Issue escalated to Human Support. Reason: Customer sentiment flagged as highly frustrated/critical urgency. Priority: CRITICAL.",
+          "timestamp": "2026-11-25T06:18:08.175Z"
+        }
+      ],
+      "createdAt": "2026-11-25T06:18:08.176Z",
+      "updatedAt": "2026-11-25T06:18:08.176Z"
+    }
+  ],
+  "conversations": [
+    {
+      "_id": "6b067acd9060ee8caa43f039",
+      "conversationId": "conv_demo_sample_01",
+      "customer": "6b067acbfea0e924ae26b5ec",
+      "title": "Order Status & Return Policy Inquiry",
+      "status": "active",
+      "metadata": {
+        "intent": "order_inquiry",
+        "sentiment": "positive",
+        "urgency": "medium",
+        "orderNumber": "ORD-89421"
+      },
+      "messages": [
+        {
+          "id": "msg_seed_1",
+          "sender": "customer",
+          "senderName": "Alex Chen",
+          "text": "Hi! Can you check the delivery status of my order ORD-89421?",
+          "timestamp": "2026-11-25T05:36:04.818Z"
+        },
+        {
+          "id": "msg_seed_2",
+          "sender": "ai_assistant",
+          "senderName": "SupportX AI Agent",
+          "text": "Your order **ORD-89421** (Apex Pro Wireless Noise-Cancelling Headphones + HyperCharge 100W GaN Fast Charger — Total: $239.98) has been dispatched via **FedEx** (Tracking: `FDX-994821034`). Estimated delivery date: **Tomorrow**.",
+          "timestamp": "2026-11-25T05:37:04.818Z",
+          "agentPath": [
+            "Customer Understanding Agent",
+            "Order Management Agent",
+            "Response Review Agent"
+          ],
+          "toolsCalled": [
+            {
+              "toolName": "getOrderDetails",
+              "status": "success"
+            }
+          ],
+          "artifacts": {
+            "type": "order_status_card",
+            "order": {
+              "orderId": "ORD-89421",
+              "totalAmount": 239.98,
+              "shippingStatus": "shipped",
+              "carrier": "FedEx",
+              "trackingNumber": "FDX-994821034",
+              "estimatedDelivery": "2026-11-26"
+            }
+          },
+          "confidence": 0.98,
+          "intent": "order_inquiry",
+          "sentiment": "neutral",
+          "urgency": "medium"
+        }
+      ],
+      "createdAt": "2026-11-25T06:06:05.020Z",
+      "updatedAt": "2026-11-25T06:06:05.020Z"
+    },
+    {
+      "_id": "6b067d2e62f2ac45f5e3de64",
+      "conversationId": "conv_1795587374711_rd1j5",
+      "customer": "6b067acbfea0e924ae26b5ec",
+      "title": "Where is my order ORD-89421 and whe...",
+      "messages": [],
+      "status": "active",
+      "metadata": {},
+      "createdAt": "2026-11-25T06:16:14.713Z",
+      "updatedAt": "2026-11-25T06:16:14.713Z"
+    },
+    {
+      "_id": "6b067d4afc75ef7952b2fa22",
+      "conversationId": "conv_1795587402288_d0qmp",
+      "customer": "6b067acbfea0e924ae26b5ec",
+      "title": "Where is my order ORD-89421 and whe...",
+      "messages": [
+        {
+          "id": "msg_1795587402418_u",
+          "sender": "customer",
+          "senderName": "You",
+          "text": "Where is my order ORD-89421 and when will it arrive?",
+          "timestamp": "2026-11-25T06:16:42.418Z"
+        },
+        {
+          "id": "msg_1795587402418_ai",
+          "sender": "ai_assistant",
+          "senderName": "SupportX AI Agent",
+          "text": "Your order **ORD-89421** (1x Apex Pro Wireless Noise-Cancelling Headphones ($199.99), 1x HyperCharge 100W GaN Fast Charger ($39.99) — Total: $239.98) has been dispatched via FedEx. Tracking number: FDX-994821034. Estimated delivery date: **2026-11-26**.",
+          "timestamp": "2026-11-25T06:16:42.418Z",
+          "agentPath": [
+            "Customer Understanding Agent",
+            "Order Management Agent",
+            "Response Review Agent"
+          ],
+          "toolsCalled": [
+            {
+              "toolName": "getOrderDetails",
+              "inputs": {
+                "orderId": "ORD-89421",
+                "customerId": "6b067acbfea0e924ae26b5ec"
+              },
+              "outputs": {
+                "success": true,
+                "found": true,
+                "orderId": "ORD-89421",
+                "id": "6b067acc78ea7d35b085b86e",
+                "orderDate": "2026-11-23T06:06:04.818Z",
+                "customerId": "6b067acbfea0e924ae26b5ec",
+                "products": [
+                  {
+                    "name": "Apex Pro Wireless Noise-Cancelling Headphones",
+                    "quantity": 1,
+                    "price": 199.99,
+                    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+                    "sku": "APX-HD-01"
+                  },
+                  {
+                    "name": "HyperCharge 100W GaN Fast Charger",
+                    "quantity": 1,
+                    "price": 39.99,
+                    "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=500",
+                    "sku": "HC-100-GAN"
+                  }
+                ],
+                "totalAmount": 239.98,
+                "paymentStatus": "paid",
+                "paymentMethod": "credit_card",
+                "shippingStatus": "shipped",
+                "carrier": "FedEx",
+                "trackingNumber": "FDX-994821034",
+                "shippingAddress": {
+                  "street": "742 Evergreen Terrace",
+                  "city": "Springfield",
+                  "state": "OR",
+                  "zipCode": "97477",
+                  "country": "USA"
+                },
+                "estimatedDelivery": "2026-11-26",
+                "actualDelivery": null,
+                "statusTimeline": [
+                  {
+                    "status": "processing",
+                    "timestamp": "2026-11-23T06:06:04.818Z",
+                    "note": "Order placed & payment verified"
+                  },
+                  {
+                    "status": "shipped",
+                    "timestamp": "2026-11-24T18:06:04.818Z",
+                    "note": "Package dispatched via FedEx Express Hub"
+                  }
+                ]
+              },
+              "status": "success"
+            }
+          ],
+          "artifacts": {
+            "type": "order_status_card",
+            "order": {
+              "success": true,
+              "found": true,
+              "orderId": "ORD-89421",
+              "id": "6b067acc78ea7d35b085b86e",
+              "orderDate": "2026-11-23T06:06:04.818Z",
+              "customerId": "6b067acbfea0e924ae26b5ec",
+              "products": [
+                {
+                  "name": "Apex Pro Wireless Noise-Cancelling Headphones",
+                  "quantity": 1,
+                  "price": 199.99,
+                  "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+                  "sku": "APX-HD-01"
+                },
+                {
+                  "name": "HyperCharge 100W GaN Fast Charger",
+                  "quantity": 1,
+                  "price": 39.99,
+                  "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=500",
+                  "sku": "HC-100-GAN"
+                }
+              ],
+              "totalAmount": 239.98,
+              "paymentStatus": "paid",
+              "paymentMethod": "credit_card",
+              "shippingStatus": "shipped",
+              "carrier": "FedEx",
+              "trackingNumber": "FDX-994821034",
+              "shippingAddress": {
+                "street": "742 Evergreen Terrace",
+                "city": "Springfield",
+                "state": "OR",
+                "zipCode": "97477",
+                "country": "USA"
+              },
+              "estimatedDelivery": "2026-11-26",
+              "actualDelivery": null,
+              "statusTimeline": [
+                {
+                  "status": "processing",
+                  "timestamp": "2026-11-23T06:06:04.818Z",
+                  "note": "Order placed & payment verified"
+                },
+                {
+                  "status": "shipped",
+                  "timestamp": "2026-11-24T18:06:04.818Z",
+                  "note": "Package dispatched via FedEx Express Hub"
+                }
+              ]
+            }
+          },
+          "confidence": 0.95,
+          "intent": "order_inquiry",
+          "sentiment": "neutral",
+          "urgency": "high"
+        }
+      ],
+      "status": "active",
+      "metadata": {
+        "intent": "order_inquiry",
+        "sentiment": "neutral",
+        "urgency": "high",
+        "escalated": false,
+        "ticketId": "",
+        "orderNumber": "ORD-89421"
+      },
+      "createdAt": "2026-11-25T06:16:42.290Z",
+      "updatedAt": "2026-11-25T06:16:42.418Z"
+    },
+    {
+      "_id": "6b067d4a94f1daca6d988cf5",
+      "conversationId": "conv_1795587402445_28g67",
+      "customer": "6b067acbfea0e924ae26b5ec",
+      "title": "I need noise cancelling headphones ...",
+      "messages": [
+        {
+          "id": "msg_1795587402535_u",
+          "sender": "customer",
+          "senderName": "You",
+          "text": "I need noise cancelling headphones with long battery life under $250",
+          "timestamp": "2026-11-25T06:16:42.535Z"
+        },
+        {
+          "id": "msg_1795587402535_ai",
+          "sender": "ai_assistant",
+          "senderName": "SupportX AI Agent",
+          "text": "We couldn't find any products matching those exact specifications in our catalog right now. Would you like to check a different category or price range?",
+          "timestamp": "2026-11-25T06:16:42.535Z",
+          "agentPath": [
+            "Customer Understanding Agent",
+            "Product Recommendation Agent",
+            "Response Review Agent"
+          ],
+          "toolsCalled": [
+            {
+              "toolName": "searchProducts",
+              "inputs": {
+                "keyword": "i need noise cancelling headph",
+                "category": "Audio",
+                "priceRange": {
+                  "min": null,
+                  "max": 250
+                }
+              },
+              "outputs": {
+                "success": true,
+                "totalFound": 0,
+                "products": []
+              },
+              "status": "empty"
+            }
+          ],
+          "artifacts": null,
+          "confidence": 0.95,
+          "intent": "product_recommendation",
+          "sentiment": "neutral",
+          "urgency": "medium"
+        }
+      ],
+      "status": "active",
+      "metadata": {
+        "intent": "product_recommendation",
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "escalated": false,
+        "ticketId": "",
+        "orderNumber": ""
+      },
+      "createdAt": "2026-11-25T06:16:42.445Z",
+      "updatedAt": "2026-11-25T06:16:42.535Z"
+    },
+    {
+      "_id": "6b067d4a41b9f5dd60f677db",
+      "conversationId": "conv_1795587402567_tty2o",
+      "customer": "6b067acbfea0e924ae26b5ec",
+      "title": "What is your return policy and how ...",
+      "messages": [
+        {
+          "id": "msg_1795587402685_u",
+          "sender": "customer",
+          "senderName": "You",
+          "text": "What is your return policy and how many days do I have?",
+          "timestamp": "2026-11-25T06:16:42.685Z"
+        },
+        {
+          "id": "msg_1795587402685_ai",
+          "sender": "ai_assistant",
+          "senderName": "SupportX AI Agent",
+          "text": "Our standard policy offers a 30-day hassle-free return window on unused items in original packaging, full refunds processed within 3-5 business days, and 1-year manufacturer warranty coverage on all electronics.",
+          "timestamp": "2026-11-25T06:16:42.685Z",
+          "agentPath": [
+            "Customer Understanding Agent",
+            "FAQ and Policy Agent",
+            "Response Review Agent"
+          ],
+          "toolsCalled": [
+            {
+              "toolName": "searchBusinessFAQ",
+              "inputs": {
+                "query": "What is your return policy and how many days do I have?",
+                "category": "returns_refunds"
+              },
+              "outputs": {
+                "matchesCount": 0
+              },
+              "status": "success"
+            }
+          ],
+          "artifacts": null,
+          "confidence": 0.95,
+          "intent": "return_refund",
+          "sentiment": "neutral",
+          "urgency": "medium"
+        }
+      ],
+      "status": "active",
+      "metadata": {
+        "intent": "return_refund",
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "escalated": false,
+        "ticketId": "",
+        "orderNumber": ""
+      },
+      "createdAt": "2026-11-25T06:16:42.568Z",
+      "updatedAt": "2026-11-25T06:16:42.685Z"
+    },
+    {
+      "_id": "6b067d4a3f6b013577130bc3",
+      "conversationId": "conv_1795587402717_i7e03",
+      "customer": "6b067acbfea0e924ae26b5ec",
+      "title": "I am extremely furious! This is rid...",
+      "messages": [
+        {
+          "id": "msg_1795587402805_u",
+          "sender": "customer",
+          "senderName": "You",
+          "text": "I am extremely furious! This is ridiculous, transfer me to a human manager immediately!",
+          "timestamp": "2026-11-25T06:16:42.805Z"
+        },
+        {
+          "id": "msg_1795587402805_ai",
+          "sender": "system",
+          "senderName": "SupportX Escalation",
+          "text": "I understand this requires personalized attention. I have escalated your case to our human support team under Ticket **undefined** with **CRITICAL** priority. A live support specialist has received your complete conversation summary and will take over.",
+          "timestamp": "2026-11-25T06:16:42.805Z",
+          "agentPath": [
+            "Customer Understanding Agent",
+            "Human Escalation Agent"
+          ],
+          "toolsCalled": [
+            {
+              "toolName": "escalateToHuman",
+              "inputs": {
+                "conversationId": "conv_1795587402717_i7e03",
+                "escalationReason": "Customer sentiment flagged as highly frustrated/critical urgency",
+                "priority": "critical"
+              },
+              "outputs": {
+                "success": false,
+                "error": "Invalid escalation parameters: Expected string, received null"
+              },
+              "status": "escalated"
+            }
+          ],
+          "artifacts": {
+            "type": "escalation_notice",
+            "priority": "critical"
+          },
+          "confidence": 0.95,
+          "intent": "human_escalation",
+          "sentiment": "frustrated",
+          "urgency": "critical"
+        }
+      ],
+      "status": "escalated",
+      "metadata": {
+        "intent": "human_escalation",
+        "sentiment": "frustrated",
+        "urgency": "critical",
+        "escalated": true,
+        "ticketId": "",
+        "orderNumber": ""
+      },
+      "createdAt": "2026-11-25T06:16:42.717Z",
+      "updatedAt": "2026-11-25T06:16:42.805Z"
+    },
+    {
+      "_id": "6b067d9f7b1f8bcd04524b8d",
+      "conversationId": "conv_1795587487664_324r5",
+      "customer": "6b067acbfea0e924ae26b5ec",
+      "title": "Where is my order ORD-89421 and whe...",
+      "messages": [
+        {
+          "id": "msg_1795587487755_u",
+          "sender": "customer",
+          "senderName": "You",
+          "text": "Where is my order ORD-89421 and when will it arrive?",
+          "timestamp": "2026-11-25T06:18:07.755Z"
+        },
+        {
+          "id": "msg_1795587487755_ai",
+          "sender": "ai_assistant",
+          "senderName": "SupportX AI Agent",
+          "text": "Your order **ORD-89421** (1x Apex Pro Wireless Noise-Cancelling Headphones ($199.99), 1x HyperCharge 100W GaN Fast Charger ($39.99) — Total: $239.98) has been dispatched via FedEx. Tracking number: FDX-994821034. Estimated delivery date: **2026-11-26**.",
+          "timestamp": "2026-11-25T06:18:07.755Z",
+          "agentPath": [
+            "Customer Understanding Agent",
+            "Order Management Agent",
+            "Response Review Agent"
+          ],
+          "toolsCalled": [
+            {
+              "toolName": "getOrderDetails",
+              "inputs": {
+                "orderId": "ORD-89421",
+                "customerId": "6b067acbfea0e924ae26b5ec"
+              },
+              "outputs": {
+                "success": true,
+                "found": true,
+                "orderId": "ORD-89421",
+                "id": "6b067acc78ea7d35b085b86e",
+                "orderDate": "2026-11-23T06:06:04.818Z",
+                "customerId": "6b067acbfea0e924ae26b5ec",
+                "products": [
+                  {
+                    "name": "Apex Pro Wireless Noise-Cancelling Headphones",
+                    "quantity": 1,
+                    "price": 199.99,
+                    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+                    "sku": "APX-HD-01"
+                  },
+                  {
+                    "name": "HyperCharge 100W GaN Fast Charger",
+                    "quantity": 1,
+                    "price": 39.99,
+                    "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=500",
+                    "sku": "HC-100-GAN"
+                  }
+                ],
+                "totalAmount": 239.98,
+                "paymentStatus": "paid",
+                "paymentMethod": "credit_card",
+                "shippingStatus": "shipped",
+                "carrier": "FedEx",
+                "trackingNumber": "FDX-994821034",
+                "shippingAddress": {
+                  "street": "742 Evergreen Terrace",
+                  "city": "Springfield",
+                  "state": "OR",
+                  "zipCode": "97477",
+                  "country": "USA"
+                },
+                "estimatedDelivery": "2026-11-26",
+                "actualDelivery": null,
+                "statusTimeline": [
+                  {
+                    "status": "processing",
+                    "timestamp": "2026-11-23T06:06:04.818Z",
+                    "note": "Order placed & payment verified"
+                  },
+                  {
+                    "status": "shipped",
+                    "timestamp": "2026-11-24T18:06:04.818Z",
+                    "note": "Package dispatched via FedEx Express Hub"
+                  }
+                ]
+              },
+              "status": "success"
+            }
+          ],
+          "artifacts": {
+            "type": "order_status_card",
+            "order": {
+              "success": true,
+              "found": true,
+              "orderId": "ORD-89421",
+              "id": "6b067acc78ea7d35b085b86e",
+              "orderDate": "2026-11-23T06:06:04.818Z",
+              "customerId": "6b067acbfea0e924ae26b5ec",
+              "products": [
+                {
+                  "name": "Apex Pro Wireless Noise-Cancelling Headphones",
+                  "quantity": 1,
+                  "price": 199.99,
+                  "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+                  "sku": "APX-HD-01"
+                },
+                {
+                  "name": "HyperCharge 100W GaN Fast Charger",
+                  "quantity": 1,
+                  "price": 39.99,
+                  "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=500",
+                  "sku": "HC-100-GAN"
+                }
+              ],
+              "totalAmount": 239.98,
+              "paymentStatus": "paid",
+              "paymentMethod": "credit_card",
+              "shippingStatus": "shipped",
+              "carrier": "FedEx",
+              "trackingNumber": "FDX-994821034",
+              "shippingAddress": {
+                "street": "742 Evergreen Terrace",
+                "city": "Springfield",
+                "state": "OR",
+                "zipCode": "97477",
+                "country": "USA"
+              },
+              "estimatedDelivery": "2026-11-26",
+              "actualDelivery": null,
+              "statusTimeline": [
+                {
+                  "status": "processing",
+                  "timestamp": "2026-11-23T06:06:04.818Z",
+                  "note": "Order placed & payment verified"
+                },
+                {
+                  "status": "shipped",
+                  "timestamp": "2026-11-24T18:06:04.818Z",
+                  "note": "Package dispatched via FedEx Express Hub"
+                }
+              ]
+            }
+          },
+          "confidence": 0.95,
+          "intent": "order_inquiry",
+          "sentiment": "neutral",
+          "urgency": "high"
+        }
+      ],
+      "status": "active",
+      "metadata": {
+        "intent": "order_inquiry",
+        "sentiment": "neutral",
+        "urgency": "high",
+        "escalated": false,
+        "ticketId": "",
+        "orderNumber": "ORD-89421"
+      },
+      "createdAt": "2026-11-25T06:18:07.664Z",
+      "updatedAt": "2026-11-25T06:18:07.755Z"
+    },
+    {
+      "_id": "6b067d9fd3547c8412172b12",
+      "conversationId": "conv_1795587487783_2bldw",
+      "customer": "6b067acbfea0e924ae26b5ec",
+      "title": "I need noise cancelling headphones ...",
+      "messages": [
+        {
+          "id": "msg_1795587487903_u",
+          "sender": "customer",
+          "senderName": "You",
+          "text": "I need noise cancelling headphones with long battery life under $250",
+          "timestamp": "2026-11-25T06:18:07.903Z"
+        },
+        {
+          "id": "msg_1795587487903_ai",
+          "sender": "ai_assistant",
+          "senderName": "SupportX AI Agent",
+          "text": "Here are our top recommended products tailored to your request:\n\n• **Apex Pro Wireless Noise-Cancelling Headphones** ($249.99) — Rating: 4.8★ (320 reviews). Industry-leading hybrid active noise cancellation with 40-hour battery life, ultra-plush memory foam cushions, and Hi-Res spatial audio. In Stock (45 available).\n\nWould you like more details or help placing an order for any of these?",
+          "timestamp": "2026-11-25T06:18:07.903Z",
+          "agentPath": [
+            "Customer Understanding Agent",
+            "Product Recommendation Agent",
+            "Response Review Agent"
+          ],
+          "toolsCalled": [
+            {
+              "toolName": "searchProducts",
+              "inputs": {
+                "keyword": "i need noise cancelling headph",
+                "category": "Audio",
+                "priceRange": {
+                  "min": null,
+                  "max": 250
+                }
+              },
+              "outputs": {
+                "totalFound": 1
+              },
+              "status": "success"
+            }
+          ],
+          "artifacts": {
+            "type": "product_recommendations",
+            "products": [
+              {
+                "id": "6b067acc929e32b82386fa12",
+                "name": "Apex Pro Wireless Noise-Cancelling Headphones",
+                "slug": "apex-pro-wireless-headphones",
+                "category": "Audio",
+                "description": "Industry-leading hybrid active noise cancellation with 40-hour battery life, ultra-plush memory foam cushions, and Hi-Res spatial audio.",
+                "price": 249.99,
+                "discountPrice": 199.99,
+                "stockQuantity": 45,
+                "isAvailable": true,
+                "rating": 4.8,
+                "numReviews": 320,
+                "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+                "tags": [
+                  "audio",
+                  "wireless",
+                  "noise-cancelling",
+                  "bluetooth",
+                  "headphones"
+                ],
+                "specs": {
+                  "Battery": "40 Hours",
+                  "ANC": "Active Hybrid",
+                  "Bluetooth": "5.3",
+                  "Weight": "250g"
+                }
+              }
+            ]
+          },
+          "confidence": 0.95,
+          "intent": "product_recommendation",
+          "sentiment": "neutral",
+          "urgency": "medium"
+        }
+      ],
+      "status": "active",
+      "metadata": {
+        "intent": "product_recommendation",
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "escalated": false,
+        "ticketId": "",
+        "orderNumber": ""
+      },
+      "createdAt": "2026-11-25T06:18:07.783Z",
+      "updatedAt": "2026-11-25T06:18:07.903Z"
+    },
+    {
+      "_id": "6b067d9f31b36c3a06fa9327",
+      "conversationId": "conv_1795587487940_wh3y0",
+      "customer": "6b067acbfea0e924ae26b5ec",
+      "title": "What is your return policy and how ...",
+      "messages": [
+        {
+          "id": "msg_1795587488071_u",
+          "sender": "customer",
+          "senderName": "You",
+          "text": "What is your return policy and how many days do I have?",
+          "timestamp": "2026-11-25T06:18:08.071Z"
+        },
+        {
+          "id": "msg_1795587488071_ai",
+          "sender": "ai_assistant",
+          "senderName": "SupportX AI Agent",
+          "text": "Our standard policy offers a 30-day hassle-free return window on unused items in original packaging, full refunds processed within 3-5 business days, and 1-year manufacturer warranty coverage on all electronics.",
+          "timestamp": "2026-11-25T06:18:08.071Z",
+          "agentPath": [
+            "Customer Understanding Agent",
+            "FAQ and Policy Agent",
+            "Response Review Agent"
+          ],
+          "toolsCalled": [
+            {
+              "toolName": "searchBusinessFAQ",
+              "inputs": {
+                "query": "What is your return policy and how many days do I have?",
+                "category": "returns_refunds"
+              },
+              "outputs": {
+                "matchesCount": 0
+              },
+              "status": "success"
+            }
+          ],
+          "artifacts": null,
+          "confidence": 0.95,
+          "intent": "return_refund",
+          "sentiment": "neutral",
+          "urgency": "medium"
+        }
+      ],
+      "status": "active",
+      "metadata": {
+        "intent": "return_refund",
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "escalated": false,
+        "ticketId": "",
+        "orderNumber": ""
+      },
+      "createdAt": "2026-11-25T06:18:07.940Z",
+      "updatedAt": "2026-11-25T06:18:08.071Z"
+    },
+    {
+      "_id": "6b067da02d6a011f617de88f",
+      "conversationId": "conv_1795587488106_j7vvv",
+      "customer": "6b067acbfea0e924ae26b5ec",
+      "title": "I am extremely furious! This is rid...",
+      "messages": [
+        {
+          "id": "msg_1795587488270_u",
+          "sender": "customer",
+          "senderName": "You",
+          "text": "I am extremely furious! This is ridiculous, transfer me to a human manager immediately!",
+          "timestamp": "2026-11-25T06:18:08.270Z"
+        },
+        {
+          "id": "msg_1795587488270_ai",
+          "sender": "system",
+          "senderName": "SupportX Escalation",
+          "text": "I understand this requires personalized attention. I have escalated your case to our human support team under Ticket **TKT-59694** with **CRITICAL** priority. A live support specialist has received your complete conversation summary and will take over.",
+          "timestamp": "2026-11-25T06:18:08.270Z",
+          "agentPath": [
+            "Customer Understanding Agent",
+            "Human Escalation Agent"
+          ],
+          "toolsCalled": [
+            {
+              "toolName": "escalateToHuman",
+              "inputs": {
+                "conversationId": "conv_1795587488106_j7vvv",
+                "escalationReason": "Customer sentiment flagged as highly frustrated/critical urgency",
+                "priority": "critical"
+              },
+              "outputs": {
+                "success": true,
+                "escalated": true,
+                "ticketId": "TKT-59694",
+                "id": "6b067da0599c7e7f503ea088",
+                "assignedAgent": "Live Agent Alerted",
+                "escalationReason": "Customer sentiment flagged as highly frustrated/critical urgency",
+                "status": "escalated",
+                "message": "Your case has been directly connected to a senior human support specialist. An agent will join shortly."
+              },
+              "status": "escalated"
+            }
+          ],
+          "artifacts": {
+            "type": "escalation_notice",
+            "ticketId": "TKT-59694",
+            "priority": "critical"
+          },
+          "confidence": 0.95,
+          "intent": "human_escalation",
+          "sentiment": "frustrated",
+          "urgency": "critical"
+        }
+      ],
+      "status": "escalated",
+      "metadata": {
+        "intent": "human_escalation",
+        "sentiment": "frustrated",
+        "urgency": "critical",
+        "escalated": true,
+        "ticketId": "TKT-59694",
+        "orderNumber": ""
+      },
+      "createdAt": "2026-11-25T06:18:08.106Z",
+      "updatedAt": "2026-11-25T06:18:08.270Z"
+    }
+  ],
+  "agentlogs": [
+    {
+      "_id": "6b067d2eb11037839294d73a",
+      "conversationId": "conv_1795587374711_rd1j5",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Customer Understanding Agent",
+      "goal": "Analyze customer message, extract intent, entities (orderId, product, category), sentiment, and urgency",
+      "toolName": "intent_and_entity_extractor",
+      "inputs": {
+        "message": "Where is my order ORD-89421 and when will it arrive?"
+      },
+      "outputs": {
+        "intent": "order_inquiry",
+        "entities": {
+          "orderId": "ORD-89421",
+          "productKeywords": null,
+          "category": null,
+          "priceRange": {
+            "min": null,
+            "max": null
+          }
+        },
+        "sentiment": "neutral",
+        "urgency": "high",
+        "clarificationNeeded": false,
+        "clarificationQuestion": null,
+        "summary": "Customer expressed order_inquiry with neutral sentiment and high urgency."
+      },
+      "confidence": 0.98,
+      "durationMs": 8,
+      "timestamp": "2026-11-25T06:16:14.769Z",
+      "createdAt": "2026-11-25T06:16:14.770Z",
+      "updatedAt": "2026-11-25T06:16:14.770Z"
+    },
+    {
+      "_id": "6b067d4a82b1d2acc87f3fe3",
+      "conversationId": "conv_1795587402288_d0qmp",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Customer Understanding Agent",
+      "goal": "Analyze customer message, extract intent, entities (orderId, product, category), sentiment, and urgency",
+      "toolName": "intent_and_entity_extractor",
+      "inputs": {
+        "message": "Where is my order ORD-89421 and when will it arrive?"
+      },
+      "outputs": {
+        "intent": "order_inquiry",
+        "entities": {
+          "orderId": "ORD-89421",
+          "productKeywords": null,
+          "category": null,
+          "priceRange": {
+            "min": null,
+            "max": null
+          }
+        },
+        "sentiment": "neutral",
+        "urgency": "high",
+        "clarificationNeeded": false,
+        "clarificationQuestion": null,
+        "summary": "Customer expressed order_inquiry with neutral sentiment and high urgency."
+      },
+      "confidence": 0.98,
+      "durationMs": 6,
+      "timestamp": "2026-11-25T06:16:42.316Z",
+      "createdAt": "2026-11-25T06:16:42.316Z",
+      "updatedAt": "2026-11-25T06:16:42.316Z"
+    },
+    {
+      "_id": "6b067d4ad3c49e096cea59bb",
+      "conversationId": "conv_1795587402288_d0qmp",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Order Management Agent",
+      "goal": "Retrieve real database order records and clearly explain status, delivery tracking, and items",
+      "toolName": "getOrderDetails",
+      "inputs": {
+        "orderId": "ORD-89421",
+        "customerId": "6b067acbfea0e924ae26b5ec"
+      },
+      "outputs": {
+        "success": true,
+        "found": true,
+        "orderId": "ORD-89421",
+        "id": "6b067acc78ea7d35b085b86e",
+        "orderDate": "2026-11-23T06:06:04.818Z",
+        "customerId": "6b067acbfea0e924ae26b5ec",
+        "products": [
+          {
+            "name": "Apex Pro Wireless Noise-Cancelling Headphones",
+            "quantity": 1,
+            "price": 199.99,
+            "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+            "sku": "APX-HD-01"
+          },
+          {
+            "name": "HyperCharge 100W GaN Fast Charger",
+            "quantity": 1,
+            "price": 39.99,
+            "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=500",
+            "sku": "HC-100-GAN"
+          }
+        ],
+        "totalAmount": 239.98,
+        "paymentStatus": "paid",
+        "paymentMethod": "credit_card",
+        "shippingStatus": "shipped",
+        "carrier": "FedEx",
+        "trackingNumber": "FDX-994821034",
+        "shippingAddress": {
+          "street": "742 Evergreen Terrace",
+          "city": "Springfield",
+          "state": "OR",
+          "zipCode": "97477",
+          "country": "USA"
+        },
+        "estimatedDelivery": "2026-11-26",
+        "actualDelivery": null,
+        "statusTimeline": [
+          {
+            "status": "processing",
+            "timestamp": "2026-11-23T06:06:04.818Z",
+            "note": "Order placed & payment verified"
+          },
+          {
+            "status": "shipped",
+            "timestamp": "2026-11-24T18:06:04.818Z",
+            "note": "Package dispatched via FedEx Express Hub"
+          }
+        ]
+      },
+      "confidence": 1,
+      "durationMs": 4,
+      "timestamp": "2026-11-25T06:16:42.363Z",
+      "createdAt": "2026-11-25T06:16:42.363Z",
+      "updatedAt": "2026-11-25T06:16:42.363Z"
+    },
+    {
+      "_id": "6b067d4a67d5e5d4f87b2f98",
+      "conversationId": "conv_1795587402288_d0qmp",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Response Review Agent",
+      "goal": "Audit candidate response for factual database grounding, policy adherence, and hallucination",
+      "toolName": "hallucination_and_policy_auditor",
+      "inputs": {
+        "sourceAgent": "Order Management Agent",
+        "candidateLength": 253
+      },
+      "outputs": {
+        "approved": true,
+        "confidenceScore": 95,
+        "groundedInDb": true,
+        "violations": [],
+        "critique": "Response is fully grounded in database tools and complies with business policies.",
+        "recommendedAction": "send"
+      },
+      "confidence": 0.95,
+      "reviewResult": {
+        "approved": true,
+        "reason": "Response is fully grounded in database tools and complies with business policies.",
+        "groundedInDb": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-11-25T06:16:42.386Z",
+      "createdAt": "2026-11-25T06:16:42.386Z",
+      "updatedAt": "2026-11-25T06:16:42.386Z"
+    },
+    {
+      "_id": "6b067d4a2fa5d9a19217b1b3",
+      "conversationId": "conv_1795587402445_28g67",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Customer Understanding Agent",
+      "goal": "Analyze customer message, extract intent, entities (orderId, product, category), sentiment, and urgency",
+      "toolName": "intent_and_entity_extractor",
+      "inputs": {
+        "message": "I need noise cancelling headphones with long battery life under $250"
+      },
+      "outputs": {
+        "intent": "product_recommendation",
+        "entities": {
+          "orderId": null,
+          "productKeywords": "i need noise cancelling headph",
+          "category": "Audio",
+          "priceRange": {
+            "min": null,
+            "max": 250
+          }
+        },
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "clarificationNeeded": false,
+        "clarificationQuestion": null,
+        "summary": "Customer expressed product_recommendation with neutral sentiment and medium urgency."
+      },
+      "confidence": 0.98,
+      "durationMs": 2,
+      "timestamp": "2026-11-25T06:16:42.476Z",
+      "createdAt": "2026-11-25T06:16:42.476Z",
+      "updatedAt": "2026-11-25T06:16:42.476Z"
+    },
+    {
+      "_id": "6b067d4a9f0a99f81801675c",
+      "conversationId": "conv_1795587402445_28g67",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Response Review Agent",
+      "goal": "Audit candidate response for factual database grounding, policy adherence, and hallucination",
+      "toolName": "hallucination_and_policy_auditor",
+      "inputs": {
+        "sourceAgent": "Product Recommendation Agent",
+        "candidateLength": 152
+      },
+      "outputs": {
+        "approved": true,
+        "confidenceScore": 95,
+        "groundedInDb": true,
+        "violations": [],
+        "critique": "Response is fully grounded in database tools and complies with business policies.",
+        "recommendedAction": "send"
+      },
+      "confidence": 0.95,
+      "reviewResult": {
+        "approved": true,
+        "reason": "Response is fully grounded in database tools and complies with business policies.",
+        "groundedInDb": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-11-25T06:16:42.503Z",
+      "createdAt": "2026-11-25T06:16:42.503Z",
+      "updatedAt": "2026-11-25T06:16:42.503Z"
+    },
+    {
+      "_id": "6b067d4a7205e69f066ff225",
+      "conversationId": "conv_1795587402567_tty2o",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Customer Understanding Agent",
+      "goal": "Analyze customer message, extract intent, entities (orderId, product, category), sentiment, and urgency",
+      "toolName": "intent_and_entity_extractor",
+      "inputs": {
+        "message": "What is your return policy and how many days do I have?"
+      },
+      "outputs": {
+        "intent": "return_refund",
+        "entities": {
+          "orderId": null,
+          "productKeywords": null,
+          "category": null,
+          "priceRange": {
+            "min": null,
+            "max": null
+          }
+        },
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "clarificationNeeded": false,
+        "clarificationQuestion": null,
+        "summary": "Customer expressed return_refund with neutral sentiment and medium urgency."
+      },
+      "confidence": 0.98,
+      "durationMs": 1,
+      "timestamp": "2026-11-25T06:16:42.592Z",
+      "createdAt": "2026-11-25T06:16:42.592Z",
+      "updatedAt": "2026-11-25T06:16:42.592Z"
+    },
+    {
+      "_id": "6b067d4a5df8b6d4175796d3",
+      "conversationId": "conv_1795587402567_tty2o",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "FAQ and Policy Agent",
+      "goal": "Retrieve business FAQs, return/refund/warranty policies, and provide grounded policy guidance",
+      "toolName": "searchBusinessFAQ",
+      "inputs": {
+        "query": "What is your return policy and how many days do I have?",
+        "category": "returns_refunds"
+      },
+      "outputs": {
+        "matchesCount": 0
+      },
+      "confidence": 0.97,
+      "durationMs": 1,
+      "timestamp": "2026-11-25T06:16:42.621Z",
+      "createdAt": "2026-11-25T06:16:42.621Z",
+      "updatedAt": "2026-11-25T06:16:42.621Z"
+    },
+    {
+      "_id": "6b067d4abe1dcf6ffe6f7588",
+      "conversationId": "conv_1795587402567_tty2o",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Response Review Agent",
+      "goal": "Audit candidate response for factual database grounding, policy adherence, and hallucination",
+      "toolName": "hallucination_and_policy_auditor",
+      "inputs": {
+        "sourceAgent": "FAQ and Policy Agent",
+        "candidateLength": 211
+      },
+      "outputs": {
+        "approved": true,
+        "confidenceScore": 95,
+        "groundedInDb": true,
+        "violations": [],
+        "critique": "Response is fully grounded in database tools and complies with business policies.",
+        "recommendedAction": "send"
+      },
+      "confidence": 0.95,
+      "reviewResult": {
+        "approved": true,
+        "reason": "Response is fully grounded in database tools and complies with business policies.",
+        "groundedInDb": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-11-25T06:16:42.653Z",
+      "createdAt": "2026-11-25T06:16:42.653Z",
+      "updatedAt": "2026-11-25T06:16:42.653Z"
+    },
+    {
+      "_id": "6b067d4aa73ac58021c501f7",
+      "conversationId": "conv_1795587402717_i7e03",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Customer Understanding Agent",
+      "goal": "Analyze customer message, extract intent, entities (orderId, product, category), sentiment, and urgency",
+      "toolName": "intent_and_entity_extractor",
+      "inputs": {
+        "message": "I am extremely furious! This is ridiculous, transfer me to a human manager immediately!"
+      },
+      "outputs": {
+        "intent": "human_escalation",
+        "entities": {
+          "orderId": null,
+          "productKeywords": null,
+          "category": null,
+          "priceRange": {
+            "min": null,
+            "max": null
+          }
+        },
+        "sentiment": "frustrated",
+        "urgency": "critical",
+        "clarificationNeeded": false,
+        "clarificationQuestion": null,
+        "summary": "Customer expressed human_escalation with frustrated sentiment and critical urgency."
+      },
+      "confidence": 0.98,
+      "durationMs": 0,
+      "timestamp": "2026-11-25T06:16:42.752Z",
+      "createdAt": "2026-11-25T06:16:42.752Z",
+      "updatedAt": "2026-11-25T06:16:42.752Z"
+    },
+    {
+      "_id": "6b067d4a833348c27150ee2e",
+      "conversationId": "conv_1795587402717_i7e03",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Human Escalation Agent",
+      "goal": "Prepare context-rich escalation dossier, summarize customer issue, and hand over to human agent",
+      "toolName": "escalateToHuman",
+      "inputs": {
+        "conversationId": "conv_1795587402717_i7e03",
+        "escalationReason": "Customer sentiment flagged as highly frustrated/critical urgency",
+        "priority": "critical"
+      },
+      "outputs": {
+        "success": false,
+        "error": "Invalid escalation parameters: Expected string, received null"
+      },
+      "confidence": 1,
+      "durationMs": 2,
+      "timestamp": "2026-11-25T06:16:42.780Z",
+      "createdAt": "2026-11-25T06:16:42.780Z",
+      "updatedAt": "2026-11-25T06:16:42.780Z"
+    },
+    {
+      "_id": "6b067d9f113683bddd702aac",
+      "conversationId": "conv_1795587487664_324r5",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Customer Understanding Agent",
+      "goal": "Analyze customer message, extract intent, entities (orderId, product, category), sentiment, and urgency",
+      "toolName": "intent_and_entity_extractor",
+      "inputs": {
+        "message": "Where is my order ORD-89421 and when will it arrive?"
+      },
+      "outputs": {
+        "intent": "order_inquiry",
+        "entities": {
+          "orderId": "ORD-89421",
+          "productKeywords": null,
+          "category": null,
+          "priceRange": {
+            "min": null,
+            "max": null
+          }
+        },
+        "sentiment": "neutral",
+        "urgency": "high",
+        "clarificationNeeded": false,
+        "clarificationQuestion": null,
+        "summary": "Customer expressed order_inquiry with neutral sentiment and high urgency."
+      },
+      "confidence": 0.98,
+      "durationMs": 1,
+      "timestamp": "2026-11-25T06:18:07.674Z",
+      "createdAt": "2026-11-25T06:18:07.674Z",
+      "updatedAt": "2026-11-25T06:18:07.674Z"
+    },
+    {
+      "_id": "6b067d9f21997da7b1384d43",
+      "conversationId": "conv_1795587487664_324r5",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Order Management Agent",
+      "goal": "Retrieve real database order records and clearly explain status, delivery tracking, and items",
+      "toolName": "getOrderDetails",
+      "inputs": {
+        "orderId": "ORD-89421",
+        "customerId": "6b067acbfea0e924ae26b5ec"
+      },
+      "outputs": {
+        "success": true,
+        "found": true,
+        "orderId": "ORD-89421",
+        "id": "6b067acc78ea7d35b085b86e",
+        "orderDate": "2026-11-23T06:06:04.818Z",
+        "customerId": "6b067acbfea0e924ae26b5ec",
+        "products": [
+          {
+            "name": "Apex Pro Wireless Noise-Cancelling Headphones",
+            "quantity": 1,
+            "price": 199.99,
+            "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+            "sku": "APX-HD-01"
+          },
+          {
+            "name": "HyperCharge 100W GaN Fast Charger",
+            "quantity": 1,
+            "price": 39.99,
+            "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=500",
+            "sku": "HC-100-GAN"
+          }
+        ],
+        "totalAmount": 239.98,
+        "paymentStatus": "paid",
+        "paymentMethod": "credit_card",
+        "shippingStatus": "shipped",
+        "carrier": "FedEx",
+        "trackingNumber": "FDX-994821034",
+        "shippingAddress": {
+          "street": "742 Evergreen Terrace",
+          "city": "Springfield",
+          "state": "OR",
+          "zipCode": "97477",
+          "country": "USA"
+        },
+        "estimatedDelivery": "2026-11-26",
+        "actualDelivery": null,
+        "statusTimeline": [
+          {
+            "status": "processing",
+            "timestamp": "2026-11-23T06:06:04.818Z",
+            "note": "Order placed & payment verified"
+          },
+          {
+            "status": "shipped",
+            "timestamp": "2026-11-24T18:06:04.818Z",
+            "note": "Package dispatched via FedEx Express Hub"
+          }
+        ]
+      },
+      "confidence": 1,
+      "durationMs": 6,
+      "timestamp": "2026-11-25T06:18:07.706Z",
+      "createdAt": "2026-11-25T06:18:07.706Z",
+      "updatedAt": "2026-11-25T06:18:07.706Z"
+    },
+    {
+      "_id": "6b067d9f76bd6711c43413e6",
+      "conversationId": "conv_1795587487664_324r5",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Response Review Agent",
+      "goal": "Audit candidate response for factual database grounding, policy adherence, and hallucination",
+      "toolName": "hallucination_and_policy_auditor",
+      "inputs": {
+        "sourceAgent": "Order Management Agent",
+        "candidateLength": 253
+      },
+      "outputs": {
+        "approved": true,
+        "confidenceScore": 95,
+        "groundedInDb": true,
+        "violations": [],
+        "critique": "Response is fully grounded in database tools and complies with business policies.",
+        "recommendedAction": "send"
+      },
+      "confidence": 0.95,
+      "reviewResult": {
+        "approved": true,
+        "reason": "Response is fully grounded in database tools and complies with business policies.",
+        "groundedInDb": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-11-25T06:18:07.725Z",
+      "createdAt": "2026-11-25T06:18:07.725Z",
+      "updatedAt": "2026-11-25T06:18:07.725Z"
+    },
+    {
+      "_id": "6b067d9fbf0ecc1f54b5b876",
+      "conversationId": "conv_1795587487783_2bldw",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Customer Understanding Agent",
+      "goal": "Analyze customer message, extract intent, entities (orderId, product, category), sentiment, and urgency",
+      "toolName": "intent_and_entity_extractor",
+      "inputs": {
+        "message": "I need noise cancelling headphones with long battery life under $250"
+      },
+      "outputs": {
+        "intent": "product_recommendation",
+        "entities": {
+          "orderId": null,
+          "productKeywords": "i need noise cancelling headph",
+          "category": "Audio",
+          "priceRange": {
+            "min": null,
+            "max": 250
+          }
+        },
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "clarificationNeeded": false,
+        "clarificationQuestion": null,
+        "summary": "Customer expressed product_recommendation with neutral sentiment and medium urgency."
+      },
+      "confidence": 0.98,
+      "durationMs": 2,
+      "timestamp": "2026-11-25T06:18:07.816Z",
+      "createdAt": "2026-11-25T06:18:07.816Z",
+      "updatedAt": "2026-11-25T06:18:07.816Z"
+    },
+    {
+      "_id": "6b067d9fb199bfa50b6d2502",
+      "conversationId": "conv_1795587487783_2bldw",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Product Recommendation Agent",
+      "goal": "Search store database, compare products, check stock, and recommend best matching items",
+      "toolName": "searchProducts",
+      "inputs": {
+        "keyword": "i need noise cancelling headph",
+        "category": "Audio",
+        "priceRange": {
+          "min": null,
+          "max": 250
+        }
+      },
+      "outputs": {
+        "totalFound": 1
+      },
+      "confidence": 0.96,
+      "durationMs": 4,
+      "timestamp": "2026-11-25T06:18:07.848Z",
+      "createdAt": "2026-11-25T06:18:07.848Z",
+      "updatedAt": "2026-11-25T06:18:07.848Z"
+    },
+    {
+      "_id": "6b067d9f0dbeede71818ac81",
+      "conversationId": "conv_1795587487783_2bldw",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Response Review Agent",
+      "goal": "Audit candidate response for factual database grounding, policy adherence, and hallucination",
+      "toolName": "hallucination_and_policy_auditor",
+      "inputs": {
+        "sourceAgent": "Product Recommendation Agent",
+        "candidateLength": 390
+      },
+      "outputs": {
+        "approved": true,
+        "confidenceScore": 95,
+        "groundedInDb": true,
+        "violations": [],
+        "critique": "Response is fully grounded in database tools and complies with business policies.",
+        "recommendedAction": "send"
+      },
+      "confidence": 0.95,
+      "reviewResult": {
+        "approved": true,
+        "reason": "Response is fully grounded in database tools and complies with business policies.",
+        "groundedInDb": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-11-25T06:18:07.873Z",
+      "createdAt": "2026-11-25T06:18:07.873Z",
+      "updatedAt": "2026-11-25T06:18:07.873Z"
+    },
+    {
+      "_id": "6b067d9f936adf7e8ca277f3",
+      "conversationId": "conv_1795587487940_wh3y0",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Customer Understanding Agent",
+      "goal": "Analyze customer message, extract intent, entities (orderId, product, category), sentiment, and urgency",
+      "toolName": "intent_and_entity_extractor",
+      "inputs": {
+        "message": "What is your return policy and how many days do I have?"
+      },
+      "outputs": {
+        "intent": "return_refund",
+        "entities": {
+          "orderId": null,
+          "productKeywords": null,
+          "category": null,
+          "priceRange": {
+            "min": null,
+            "max": null
+          }
+        },
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "clarificationNeeded": false,
+        "clarificationQuestion": null,
+        "summary": "Customer expressed return_refund with neutral sentiment and medium urgency."
+      },
+      "confidence": 0.98,
+      "durationMs": 0,
+      "timestamp": "2026-11-25T06:18:07.971Z",
+      "createdAt": "2026-11-25T06:18:07.971Z",
+      "updatedAt": "2026-11-25T06:18:07.971Z"
+    },
+    {
+      "_id": "6b067da0aa509db7393c6f4c",
+      "conversationId": "conv_1795587487940_wh3y0",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "FAQ and Policy Agent",
+      "goal": "Retrieve business FAQs, return/refund/warranty policies, and provide grounded policy guidance",
+      "toolName": "searchBusinessFAQ",
+      "inputs": {
+        "query": "What is your return policy and how many days do I have?",
+        "category": "returns_refunds"
+      },
+      "outputs": {
+        "matchesCount": 0
+      },
+      "confidence": 0.97,
+      "durationMs": 1,
+      "timestamp": "2026-11-25T06:18:08.007Z",
+      "createdAt": "2026-11-25T06:18:08.007Z",
+      "updatedAt": "2026-11-25T06:18:08.007Z"
+    },
+    {
+      "_id": "6b067da07c78ef4cc55f6821",
+      "conversationId": "conv_1795587487940_wh3y0",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Response Review Agent",
+      "goal": "Audit candidate response for factual database grounding, policy adherence, and hallucination",
+      "toolName": "hallucination_and_policy_auditor",
+      "inputs": {
+        "sourceAgent": "FAQ and Policy Agent",
+        "candidateLength": 211
+      },
+      "outputs": {
+        "approved": true,
+        "confidenceScore": 95,
+        "groundedInDb": true,
+        "violations": [],
+        "critique": "Response is fully grounded in database tools and complies with business policies.",
+        "recommendedAction": "send"
+      },
+      "confidence": 0.95,
+      "reviewResult": {
+        "approved": true,
+        "reason": "Response is fully grounded in database tools and complies with business policies.",
+        "groundedInDb": true
+      },
+      "durationMs": 0,
+      "timestamp": "2026-11-25T06:18:08.037Z",
+      "createdAt": "2026-11-25T06:18:08.037Z",
+      "updatedAt": "2026-11-25T06:18:08.037Z"
+    },
+    {
+      "_id": "6b067da0366b4af1e88b6883",
+      "conversationId": "conv_1795587488106_j7vvv",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Customer Understanding Agent",
+      "goal": "Analyze customer message, extract intent, entities (orderId, product, category), sentiment, and urgency",
+      "toolName": "intent_and_entity_extractor",
+      "inputs": {
+        "message": "I am extremely furious! This is ridiculous, transfer me to a human manager immediately!"
+      },
+      "outputs": {
+        "intent": "human_escalation",
+        "entities": {
+          "orderId": null,
+          "productKeywords": null,
+          "category": null,
+          "priceRange": {
+            "min": null,
+            "max": null
+          }
+        },
+        "sentiment": "frustrated",
+        "urgency": "critical",
+        "clarificationNeeded": false,
+        "clarificationQuestion": null,
+        "summary": "Customer expressed human_escalation with frustrated sentiment and critical urgency."
+      },
+      "confidence": 0.98,
+      "durationMs": 0,
+      "timestamp": "2026-11-25T06:18:08.142Z",
+      "createdAt": "2026-11-25T06:18:08.142Z",
+      "updatedAt": "2026-11-25T06:18:08.142Z"
+    },
+    {
+      "_id": "6b067da0971be7a76105ceeb",
+      "conversationId": "conv_1795587488106_j7vvv",
+      "userId": "6b067acbfea0e924ae26b5ec",
+      "agentName": "Human Escalation Agent",
+      "goal": "Prepare context-rich escalation dossier, summarize customer issue, and hand over to human agent",
+      "toolName": "escalateToHuman",
+      "inputs": {
+        "conversationId": "conv_1795587488106_j7vvv",
+        "escalationReason": "Customer sentiment flagged as highly frustrated/critical urgency",
+        "priority": "critical"
+      },
+      "outputs": {
+        "success": true,
+        "escalated": true,
+        "ticketId": "TKT-59694",
+        "id": "6b067da0599c7e7f503ea088",
+        "assignedAgent": "Live Agent Alerted",
+        "escalationReason": "Customer sentiment flagged as highly frustrated/critical urgency",
+        "status": "escalated",
+        "message": "Your case has been directly connected to a senior human support specialist. An agent will join shortly."
+      },
+      "confidence": 1,
+      "durationMs": 64,
+      "timestamp": "2026-11-25T06:18:08.237Z",
+      "createdAt": "2026-11-25T06:18:08.237Z",
+      "updatedAt": "2026-11-25T06:18:08.237Z"
+    }
+  ],
+  "supportsettings": [
+    {
+      "_id": "6b067acb0fc080d966a4d792",
+      "key": "default",
+      "confidenceThreshold": 75,
+      "autoEscalateAngry": true,
+      "enableAIReplies": true,
+      "businessHours": {
+        "start": "08:00",
+        "end": "22:00",
+        "timezone": "UTC+5:30"
+      },
+      "defaultCarrier": "FedEx",
+      "systemPrompt": "You are SupportX AI, an elite e-commerce support and sales assistant. Always provide accurate, grounded information.",
+      "supportEmail": "support@supportx.ai",
+      "supportPhone": "+1 (800) 555-SPTX",
+      "createdAt": "2026-11-25T06:06:03.918Z",
+      "updatedAt": "2026-11-25T06:06:03.918Z"
+    }
+  ],
+  "notifications": [],
+  "auditlogs": [],
+  "departments": [
+    {
+      "_id": "6b067138b9177677d8145ef6",
+      "name": "Roads & Infrastructure",
+      "code": "ROADS",
+      "description": "Pothole remediation, road asphalt laying, pedestrian footpath maintenance, bridges and flyover inspections.",
+      "contactEmail": "roads.ghmc@prajavaani.gov.in",
+      "contactPhone": "+91 40 2320 0001",
+      "SLAHours": 24,
+      "icon": "Construction",
+      "categories": [
+        "Potholes & Roads",
+        "Illegal Construction"
+      ],
+      "headOfficerName": "Er. R. S. Rao, Chief Engineer",
+      "createdAt": "2026-11-25T05:25:12.101Z",
+      "updatedAt": "2026-11-25T05:25:12.101Z"
+    },
+    {
+      "_id": "6b067138aa80a7ba445cb992",
+      "name": "Water Supply & Sewerage",
+      "code": "WATER",
+      "description": "Drinking water pipeline maintenance, sewage overflow abatement, manhole restoration, and drainage desilting.",
+      "contactEmail": "water.hmwssb@prajavaani.gov.in",
+      "contactPhone": "+91 40 2320 0002",
+      "SLAHours": 24,
+      "icon": "Droplets",
+      "categories": [
+        "Water Leakage / Drainage"
+      ],
+      "headOfficerName": "Er. P. Venkatesh, Superintending Engineer",
+      "createdAt": "2026-11-25T05:25:12.102Z",
+      "updatedAt": "2026-11-25T05:25:12.102Z"
+    },
+    {
+      "_id": "6b067138b5c9ecc24c438efb",
+      "name": "Sanitation & Solid Waste",
+      "code": "SAN",
+      "description": "Municipal solid waste collection, street sweeping, dump clearing, bio-waste remediation, and stray animal control.",
+      "contactEmail": "sanitation.ghmc@prajavaani.gov.in",
+      "contactPhone": "+91 40 2320 0003",
+      "SLAHours": 24,
+      "icon": "Trash2",
+      "categories": [
+        "Garbage & Waste",
+        "Stray Animals"
+      ],
+      "headOfficerName": "Dr. Sunitha Reddy, Chief Medical Officer of Health",
+      "createdAt": "2026-11-25T05:25:12.102Z",
+      "updatedAt": "2026-11-25T05:25:12.102Z"
+    },
+    {
+      "_id": "6b067138d5a3400ea8a5026a",
+      "name": "Electricity & Street Lighting",
+      "code": "ELEC",
+      "description": "Centralized street light maintenance, dangling cable elevation, transformer safety and LED luminaire repairs.",
+      "contactEmail": "electrical.tssouthern@prajavaani.gov.in",
+      "contactPhone": "+91 40 2320 0004",
+      "SLAHours": 12,
+      "icon": "Zap",
+      "categories": [
+        "Street Lights & Electricity"
+      ],
+      "headOfficerName": "Er. K. Srinivas, Divisional Electrical Engineer",
+      "createdAt": "2026-11-25T05:25:12.102Z",
+      "updatedAt": "2026-11-25T05:25:12.102Z"
+    },
+    {
+      "_id": "6b067138d64d8cada01183b2",
+      "name": "Public Health & Sanitation",
+      "code": "HEALTH",
+      "description": "Mosquito fogging, vector control, water contamination inspection, and public hygiene enforcement.",
+      "contactEmail": "health.ghmc@prajavaani.gov.in",
+      "contactPhone": "+91 40 2320 0005",
+      "SLAHours": 12,
+      "icon": "HeartPulse",
+      "categories": [
+        "Public Health Hazard"
+      ],
+      "headOfficerName": "Dr. M. A. Quadri, Zonal Health Officer",
+      "createdAt": "2026-11-25T05:25:12.102Z",
+      "updatedAt": "2026-11-25T05:25:12.102Z"
+    },
+    {
+      "_id": "6b067138b70ca03dddadcd61",
+      "name": "Parks & Urban Forestry",
+      "code": "PARKS",
+      "description": "Urban park maintenance, fallen tree branches, play equipment maintenance, and public green zones.",
+      "contactEmail": "parks.ghmc@prajavaani.gov.in",
+      "contactPhone": "+91 40 2320 0006",
+      "SLAHours": 48,
+      "icon": "Trees",
+      "categories": [
+        "Park Maintenance"
+      ],
+      "headOfficerName": "Sri D. Prasad, Director of Urban Biodiversity",
+      "createdAt": "2026-11-25T05:25:12.102Z",
+      "updatedAt": "2026-11-25T05:25:12.102Z"
+    }
+  ],
+  "complaints": [
+    {
+      "_id": "6b0671392373210ddcf3b941",
+      "complaintNumber": "PV-2026-0001",
+      "citizen": {
+        "_id": "6b067139b64e2a7513166311",
+        "name": "Chithanya Kumar",
+        "email": "chithanya.citizen@gmail.com",
+        "phone": "+91 99887 76655",
+        "role": "citizen",
+        "createdAt": "2026-11-25T05:25:13.239Z",
+        "updatedAt": "2026-11-25T05:25:13.239Z",
+        "isActive": true
+      },
+      "title": "Deep hazardous pothole on Road No. 36 near Metro Pillar 1420",
+      "description": "A 4-foot wide and 6-inch deep crater has formed right on the driving lane. Multiple two-wheelers skidded yesterday during rain.",
+      "category": "Potholes & Roads",
+      "department": {
+        "_id": "6b067138b9177677d8145ef6",
+        "name": "Roads & Infrastructure",
+        "code": "ROADS",
+        "description": "Pothole remediation, road asphalt laying, pedestrian footpath maintenance, bridges and flyover inspections.",
+        "contactEmail": "roads.ghmc@prajavaani.gov.in",
+        "contactPhone": "+91 40 2320 0001",
+        "SLAHours": 24,
+        "icon": "Construction",
+        "categories": [
+          "Potholes & Roads",
+          "Illegal Construction"
+        ],
+        "headOfficerName": "Er. R. S. Rao, Chief Engineer",
+        "createdAt": "2026-11-25T05:25:12.101Z",
+        "updatedAt": "2026-11-25T05:25:12.101Z"
+      },
+      "assignedOfficer": {
+        "_id": "6b067138ef01ba8d8a42eddf",
+        "name": "Er. Vikram Varma",
+        "email": "officer.roads@prajavaani.gov.in",
+        "phone": "+91 98480 22222",
+        "role": "officer",
+        "department": {
+          "_id": "6b067138b9177677d8145ef6",
+          "name": "Roads & Infrastructure",
+          "code": "ROADS",
+          "description": "Pothole remediation, road asphalt laying, pedestrian footpath maintenance, bridges and flyover inspections.",
+          "contactEmail": "roads.ghmc@prajavaani.gov.in",
+          "contactPhone": "+91 40 2320 0001",
+          "SLAHours": 24,
+          "icon": "Construction",
+          "categories": [
+            "Potholes & Roads",
+            "Illegal Construction"
+          ],
+          "headOfficerName": "Er. R. S. Rao, Chief Engineer",
+          "createdAt": "2026-11-25T05:25:12.101Z",
+          "updatedAt": "2026-11-25T05:25:12.101Z"
+        },
+        "designation": "Executive Engineer (Roads & Bridges)",
+        "officerId": "GHMC-EE-4091",
+        "wardZone": "Zone 1 - Khairatabad & Jubilee Hills",
+        "createdAt": "2026-11-25T05:25:12.352Z",
+        "updatedAt": "2026-11-25T05:25:12.352Z",
+        "isActive": true
+      },
+      "priority": "High",
+      "status": "Resolved",
+      "location": {
+        "latitude": 17.4334,
+        "longitude": 78.4069,
+        "address": "Road No. 36, Near Jubilee Hills Check Post Metro Station, Jubilee Hills, Hyderabad",
+        "city": "Hyderabad",
+        "ward": "Ward 10 - Khairatabad Circle",
+        "landmark": "Metro Pillar 1420"
+      },
+      "media": [
+        {
+          "url": "https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?auto=format&fit=crop&w=800&q=80",
+          "type": "image",
+          "name": "pothole_damage_crater.jpg"
+        }
+      ],
+      "agentAnalysis": {
+        "structuredSummary": "Severe road surface asphalt failure measuring approx 1.2m across active carriage-way posing immediate collision risk.",
+        "urgencyReason": "Rapid transit route with high vehicular density; two-wheeler accident hazard.",
+        "detectedIssues": [
+          "Sub-base aggregate displacement",
+          "Carriage-way crater"
+        ],
+        "evidenceAssessment": {
+          "issueDetected": "Deep asphalt surface depression",
+          "confidence": 0.95,
+          "observations": [
+            "Crater footprint approximately 1.2m",
+            "Sub-base aggregate exposed"
+          ],
+          "uncertainDetails": []
+        },
+        "resourcePlan": {
+          "materials": [
+            {
+              "item": "Bituminous Cold Mix Asphalt",
+              "quantity": "1.2 Tonnes",
+              "unitCost": 4500,
+              "totalCost": 5400
+            },
+            {
+              "item": "Tack Coat Emulsion",
+              "quantity": "25 L",
+              "unitCost": 85,
+              "totalCost": 2125
+            }
+          ],
+          "manpower": [
+            {
+              "role": "Road Mason",
+              "count": 1,
+              "estimatedHours": 4,
+              "hourlyRate": 180,
+              "totalCost": 720
+            },
+            {
+              "role": "Municipal Laborers",
+              "count": 2,
+              "estimatedHours": 4,
+              "hourlyRate": 120,
+              "totalCost": 960
+            }
+          ],
+          "totalEstimatedCost": 9205,
+          "calculationExplanation": "Based on GHMC standard Schedule of Rates for localized bituminous surface remediation.",
+          "proposedTimelineDays": 1,
+          "disclaimer": "AI-generated estimate for municipal planning."
+        },
+        "departmentRecommendation": {
+          "departmentName": "Roads & Infrastructure",
+          "departmentCode": "ROADS",
+          "confidence": 0.98,
+          "reason": "Direct match for road carriage-way defect"
+        }
+      },
+      "resolutionReport": {
+        "officerNotes": "Emergency road maintenance crew deployed at 06:00. Pothole cleaned, tacked, compacted with DBM mix and sealed with 20mm aggregate topcoat. Road reopened to normal traffic flow.",
+        "completionDate": "2026-11-24T05:25:13.629Z",
+        "materialsUsed": [
+          {
+            "item": "DBM Asphalt Mix",
+            "quantity": "1.2 MT",
+            "cost": 5200
+          },
+          {
+            "item": "Tack Coat RS-1",
+            "quantity": "20 Litres",
+            "cost": 1800
+          }
+        ],
+        "laborHours": 4,
+        "costIncurred": 8800,
+        "media": [
+          {
+            "url": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80",
+            "type": "image",
+            "name": "pothole_restored_smooth.jpg"
+          }
+        ]
+      },
+      "resolutionVerification": {
+        "aiVerificationSummary": "AI computer vision verified smooth asphalt compaction flush with carriage-way grade. Before-after correlation score: 96%.",
+        "beforeAfterConfidence": 0.96,
+        "issuesResolved": [
+          "Crater filled flush with road grade",
+          "Aggregate debris cleared from travel lane"
+        ],
+        "unresolvedConcerns": [],
+        "missingEvidence": [],
+        "recommendedCitizenAction": "Verified. Citizen feedback confirmed."
+      },
+      "citizenFeedback": {
+        "verified": true,
+        "status": "Accepted",
+        "rating": 5,
+        "comments": "Prompt action! The road was fixed within 18 hours. Highly appreciate the transparency.",
+        "verifiedAt": "2026-11-24T17:25:13.629Z"
+      },
+      "history": [
+        {
+          "status": "Submitted",
+          "updatedBy": "6b067139b64e2a7513166311",
+          "role": "citizen",
+          "comment": "Complaint submitted via AI multi-agent workflow",
+          "timestamp": "2026-11-23T17:25:13.629Z"
+        },
+        {
+          "status": "Assigned",
+          "updatedBy": "6b067138b3060f81ef56d8d2",
+          "role": "admin",
+          "comment": "Assigned to EE Vikram Varma",
+          "timestamp": "2026-11-23T19:25:13.629Z"
+        },
+        {
+          "status": "Work In Progress",
+          "updatedBy": "6b067138ef01ba8d8a42eddf",
+          "role": "officer",
+          "comment": "Field crew dispatched with mini-roller",
+          "timestamp": "2026-11-23T23:25:13.629Z"
+        },
+        {
+          "status": "Resolution Submitted",
+          "updatedBy": "6b067138ef01ba8d8a42eddf",
+          "role": "officer",
+          "comment": "Asphalt laid and compacted",
+          "timestamp": "2026-11-24T05:25:13.629Z"
+        },
+        {
+          "status": "Resolved",
+          "updatedBy": "6b067139b64e2a7513166311",
+          "role": "citizen",
+          "comment": "Citizen signed off with 5-star satisfaction rating",
+          "timestamp": "2026-11-24T17:25:13.629Z"
+        }
+      ],
+      "createdAt": "2026-11-23T17:25:13.629Z",
+      "updatedAt": "2026-11-25T05:25:13.629Z"
+    },
+    {
+      "_id": "6b06713918079632eaaba71a",
+      "complaintNumber": "PV-2026-0002",
+      "citizen": "6b067139b64e2a7513166311",
+      "title": "Water pipeline burst leaking drinking water onto Road No. 12",
+      "description": "Clean drinking water is gushing out of an underground pipeline joint near Banjara Hills police station. Huge wastage of potable water.",
+      "category": "Water Leakage / Drainage",
+      "department": "6b067138aa80a7ba445cb992",
+      "assignedOfficer": "6b0671384f92ee5ccc78c8b0",
+      "priority": "Emergency",
+      "status": "Awaiting Citizen Verification",
+      "location": {
+        "latitude": 17.4156,
+        "longitude": 78.4357,
+        "address": "Near Banjara Hills Police Station, Road No. 12, Banjara Hills, Hyderabad",
+        "city": "Hyderabad",
+        "ward": "Ward 18 - Banjara Hills",
+        "landmark": "Opposite Police Station Gate"
+      },
+      "media": [
+        {
+          "url": "https://images.unsplash.com/photo-1584467735871-8e85353a8413?auto=format&fit=crop&w=800&q=80",
+          "type": "image",
+          "name": "water_leakage_flow.jpg"
+        }
+      ],
+      "agentAnalysis": {
+        "structuredSummary": "High-pressure potable pipeline breach discharging continuous flow onto road carriage-way.",
+        "urgencyReason": "Potable water loss and undermining of road subgrade.",
+        "detectedIssues": [
+          "Potable water pipe burst",
+          "Carriage-way flooding"
+        ],
+        "evidenceAssessment": {
+          "issueDetected": "High volume pipeline breach",
+          "confidence": 0.93,
+          "observations": [
+            "Continuous pressurized water fountain from curb joint"
+          ],
+          "uncertainDetails": []
+        },
+        "resourcePlan": {
+          "materials": [
+            {
+              "item": "150mm DI Pipe Segment",
+              "quantity": "1 Unit",
+              "unitCost": 4200,
+              "totalCost": 4200
+            },
+            {
+              "item": "Mechanical Coupler Joint",
+              "quantity": "2 Pairs",
+              "unitCost": 1100,
+              "totalCost": 2200
+            }
+          ],
+          "manpower": [
+            {
+              "role": "Pipeline Technician",
+              "count": 1,
+              "estimatedHours": 4,
+              "hourlyRate": 200,
+              "totalCost": 800
+            },
+            {
+              "role": "Excavation Helpers",
+              "count": 2,
+              "estimatedHours": 4,
+              "hourlyRate": 130,
+              "totalCost": 1040
+            }
+          ],
+          "totalEstimatedCost": 8240,
+          "calculationExplanation": "Based on HMWSSB repair schedule for DI pressurized feeder line.",
+          "proposedTimelineDays": 1,
+          "disclaimer": "AI-generated municipal resource plan."
+        },
+        "departmentRecommendation": {
+          "departmentName": "Water Supply & Sewerage",
+          "departmentCode": "WATER",
+          "confidence": 0.99,
+          "reason": "Direct match for municipal water pipeline breach"
+        }
+      },
+      "resolutionReport": {
+        "officerNotes": "Valve 4 isolated temporarily. Trench excavated to 1.1m depth. Cracked PVC collar replaced with ductile iron mechanical clamp. Pressure tested to 4.5 bar with zero seepage. Backfilled with gravel.",
+        "completionDate": "2026-11-25T03:25:13.654Z",
+        "materialsUsed": [
+          {
+            "item": "Ductile Iron Clamp (150mm)",
+            "quantity": "1 unit",
+            "cost": 2400
+          },
+          {
+            "item": "Gravel backfill",
+            "quantity": "0.8 cu.m",
+            "cost": 1200
+          }
+        ],
+        "laborHours": 5,
+        "costIncurred": 5400,
+        "media": [
+          {
+            "url": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80",
+            "type": "image",
+            "name": "pipeline_repaired_sealed.jpg"
+          }
+        ]
+      },
+      "resolutionVerification": {
+        "aiVerificationSummary": "AI multi-agent comparison shows trench successfully backfilled and surface dry without active pooling. Verification confidence: 93%. Awaiting citizen sign-off.",
+        "beforeAfterConfidence": 0.93,
+        "issuesResolved": [
+          "Pressurized leak contained",
+          "Dry surface restored",
+          "Gravel compaction completed"
+        ],
+        "unresolvedConcerns": [],
+        "missingEvidence": [],
+        "recommendedCitizenAction": "Citizen verification required to confirm household water pressure is restored."
+      },
+      "citizenFeedback": {
+        "verified": false,
+        "status": "Pending",
+        "rating": null,
+        "comments": "",
+        "verifiedAt": null
+      },
+      "history": [
+        {
+          "status": "Submitted",
+          "updatedBy": "6b067139b64e2a7513166311",
+          "role": "citizen",
+          "comment": "Emergency report filed",
+          "timestamp": "2026-11-24T15:25:13.654Z"
+        },
+        {
+          "status": "Assigned",
+          "updatedBy": "6b067138b3060f81ef56d8d2",
+          "role": "admin",
+          "comment": "Assigned to AEE Ananya Sen",
+          "timestamp": "2026-11-24T16:25:13.654Z"
+        },
+        {
+          "status": "Work In Progress",
+          "updatedBy": "6b0671384f92ee5ccc78c8b0",
+          "role": "officer",
+          "comment": "Excavation started",
+          "timestamp": "2026-11-24T19:25:13.654Z"
+        },
+        {
+          "status": "Awaiting Citizen Verification",
+          "updatedBy": "6b0671384f92ee5ccc78c8b0",
+          "role": "officer",
+          "comment": "Resolution proof submitted. Awaiting citizen confirmation.",
+          "timestamp": "2026-11-25T03:25:13.654Z"
+        }
+      ],
+      "createdAt": "2026-11-24T15:25:13.654Z",
+      "updatedAt": "2026-11-25T05:25:13.654Z"
+    },
+    {
+      "_id": "6b067139d1137f4181143a16",
+      "complaintNumber": "PV-2026-0003",
+      "citizen": "6b0671392fbcc0989428111a",
+      "title": "Overflowing garbage bin and open dumping near Gachibowli Stadium",
+      "description": "Solid waste has not been lifted for 4 days. Street dogs and cattle scattering plastic across road. Foul stench affecting morning commuters.",
+      "category": "Garbage & Waste",
+      "department": "6b067138b5c9ecc24c438efb",
+      "assignedOfficer": "6b0671387d8d222f30287fd3",
+      "priority": "Medium",
+      "status": "Work In Progress",
+      "location": {
+        "latitude": 17.4435,
+        "longitude": 78.3489,
+        "address": "Old Bombay Highway, Near Gachibowli Indoor Stadium, Hyderabad",
+        "city": "Hyderabad",
+        "ward": "Ward 24 - Serilingampally",
+        "landmark": "Opposite Stadium Gate 2"
+      },
+      "media": [
+        {
+          "url": "https://images.unsplash.com/photo-1605600659908-0ef719419d41?auto=format&fit=crop&w=800&q=80",
+          "type": "image",
+          "name": "garbage_dump_spill.jpg"
+        }
+      ],
+      "agentAnalysis": {
+        "structuredSummary": "Accumulation of unsegregated solid municipal waste blocking sidewalk.",
+        "urgencyReason": "Sanitary hazard and stray animal attraction near public sports facility.",
+        "detectedIssues": [
+          "Secondary garbage spill",
+          "Odor nuisance"
+        ],
+        "evidenceAssessment": {
+          "issueDetected": "Overflowing municipal dumper bin",
+          "confidence": 0.96,
+          "observations": [
+            "Approx 2.5 tonnes unlifted organic and plastic refuse"
+          ],
+          "uncertainDetails": []
+        },
+        "resourcePlan": {
+          "materials": [
+            {
+              "item": "Bleaching Powder & Lime",
+              "quantity": "2 Bags",
+              "unitCost": 450,
+              "totalCost": 900
+            },
+            {
+              "item": "Compactor Vehicle Fuel",
+              "quantity": "1 Trip",
+              "unitCost": 1500,
+              "totalCost": 1500
+            }
+          ],
+          "manpower": [
+            {
+              "role": "Sanitation Workers",
+              "count": 4,
+              "estimatedHours": 3,
+              "hourlyRate": 130,
+              "totalCost": 1560
+            }
+          ],
+          "totalEstimatedCost": 3960,
+          "calculationExplanation": "Mechanized lifting and sanitary wash.",
+          "proposedTimelineDays": 1,
+          "disclaimer": "AI-generated suggestion."
+        },
+        "departmentRecommendation": {
+          "departmentName": "Sanitation & Solid Waste",
+          "departmentCode": "SAN",
+          "confidence": 0.98,
+          "reason": "Solid waste management division"
+        }
+      },
+      "history": [
+        {
+          "status": "Submitted",
+          "updatedBy": "6b0671392fbcc0989428111a",
+          "role": "citizen",
+          "comment": "Complaint lodged with photo evidence",
+          "timestamp": "2026-11-24T11:25:13.682Z"
+        },
+        {
+          "status": "Assigned",
+          "updatedBy": "6b067138b3060f81ef56d8d2",
+          "role": "admin",
+          "comment": "Routed to Inspector Ramesh Babu",
+          "timestamp": "2026-11-24T14:25:13.682Z"
+        },
+        {
+          "status": "Work In Progress",
+          "updatedBy": "6b0671387d8d222f30287fd3",
+          "role": "officer",
+          "comment": "Compactor vehicle deployed. Clearance underway.",
+          "timestamp": "2026-11-25T01:25:13.682Z"
+        }
+      ],
+      "createdAt": "2026-11-24T11:25:13.682Z",
+      "updatedAt": "2026-11-25T05:25:13.682Z"
+    },
+    {
+      "_id": "6b067139d81120b77b236b9e",
+      "complaintNumber": "PV-2026-0004",
+      "citizen": "6b0671392fbcc0989428111a",
+      "title": "మా వీధిలో 3 వీధి దీపాలు వెలగడం లేదు - రాత్రి వేళల్లో భయంకరమైన చీకటి",
+      "description": "మా వీధిలో గత 5 రోజులుగా మూడు వీధి దీపాలు వెలగడం లేదు. మహిళలు, వృద్ధులు రాత్రి నడవడానికి చాలా ఇబ్బంది పడుతున్నారు. దయచేసి వెంటనే సరిచేయండి.",
+      "rawVoiceTranscript": "మా వీధిలో మూడు స్ట్రీట్ లైట్లు పనిచేయడం లేదు, చీకటిగా ఉంది వెంటనే రిపేర్ చేయండి",
+      "language": "te",
+      "category": "Street Lights & Electricity",
+      "department": "6b067138d5a3400ea8a5026a",
+      "assignedOfficer": "6b0671391231f2c51eba43d6",
+      "priority": "Medium",
+      "status": "Assigned",
+      "location": {
+        "latitude": 17.4399,
+        "longitude": 78.4983,
+        "address": "Rashtrapati Road, Near Clock Tower, Secunderabad",
+        "city": "Hyderabad",
+        "ward": "Ward 28 - Secunderabad Cantonment",
+        "landmark": "Behind Clock Tower Police Chowki"
+      },
+      "media": [
+        {
+          "url": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+          "type": "image",
+          "name": "dark_street_light.jpg"
+        }
+      ],
+      "agentAnalysis": {
+        "structuredSummary": "Citizen submitted grievance in Telugu reporting three non-functional street luminaires on Rashtrapati Road.",
+        "urgencyReason": "Pedestrian safety and darkness hazard in commercial zone.",
+        "detectedIssues": [
+          "Blacked out street lighting segment",
+          "Burnt out LED luminaire fixtures"
+        ],
+        "evidenceAssessment": {
+          "issueDetected": "Dead street lamp poles in dark corridor",
+          "confidence": 0.89,
+          "observations": [
+            "Three sequential poles non-operational"
+          ],
+          "uncertainDetails": [
+            "Control timer vs lamp failure"
+          ]
+        },
+        "resourcePlan": {
+          "materials": [
+            {
+              "item": "70W LED Street Light Luminaire",
+              "quantity": "3 Units",
+              "unitCost": 2800,
+              "totalCost": 8400
+            },
+            {
+              "item": "Connecting wire & sleeves",
+              "quantity": "10m",
+              "unitCost": 40,
+              "totalCost": 400
+            }
+          ],
+          "manpower": [
+            {
+              "role": "Lineman",
+              "count": 1,
+              "estimatedHours": 3,
+              "hourlyRate": 220,
+              "totalCost": 660
+            },
+            {
+              "role": "Bucket Lift Operator",
+              "count": 1,
+              "estimatedHours": 2,
+              "hourlyRate": 250,
+              "totalCost": 500
+            }
+          ],
+          "totalEstimatedCost": 9960,
+          "calculationExplanation": "Derived from TSSPDCL street lighting rate contract.",
+          "proposedTimelineDays": 1,
+          "disclaimer": "AI-generated municipal resource plan."
+        },
+        "departmentRecommendation": {
+          "departmentName": "Electricity & Street Lighting",
+          "departmentCode": "ELEC",
+          "confidence": 0.99,
+          "reason": "Street light repair jurisdiction"
+        }
+      },
+      "history": [
+        {
+          "status": "Submitted",
+          "updatedBy": "6b0671392fbcc0989428111a",
+          "role": "citizen",
+          "comment": "Submitted in Telugu with voice input",
+          "timestamp": "2026-11-24T21:25:13.707Z"
+        },
+        {
+          "status": "Assigned",
+          "updatedBy": "6b067138b3060f81ef56d8d2",
+          "role": "admin",
+          "comment": "Assigned to ADE T. S. Naidu",
+          "timestamp": "2026-11-24T23:25:13.707Z"
+        }
+      ],
+      "createdAt": "2026-11-24T21:25:13.707Z",
+      "updatedAt": "2026-11-25T05:25:13.707Z"
+    },
+    {
+      "_id": "6b067139ea62aa5ca39a5ec1",
+      "complaintNumber": "PV-2026-0005",
+      "citizen": "6b067139b64e2a7513166311",
+      "title": "Dangerous open manhole on pedestrian path near Ameerpet Metro",
+      "description": "Heavy metal manhole cover is completely missing. Rainwater is filling the cavity. Someone could fall inside and drown.",
+      "category": "Water Leakage / Drainage",
+      "department": "6b067138aa80a7ba445cb992",
+      "assignedOfficer": "6b0671384f92ee5ccc78c8b0",
+      "priority": "Emergency",
+      "status": "Escalated",
+      "isEscalated": true,
+      "escalationReason": "SLA exceeded (12 hours) for life-threatening pedestrian hazard. Escalated to Commissioner desk.",
+      "location": {
+        "latitude": 17.4375,
+        "longitude": 78.4483,
+        "address": "Near Metro Pillar A820, Ameerpet Main Road, Hyderabad",
+        "city": "Hyderabad",
+        "ward": "Ward 15 - Ameerpet",
+        "landmark": "Metro Station Exit B"
+      },
+      "media": [
+        {
+          "url": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+          "type": "image",
+          "name": "missing_manhole_cover.jpg"
+        }
+      ],
+      "agentAnalysis": {
+        "structuredSummary": "Critical open chamber without protective cover in dense pedestrian transit zone.",
+        "urgencyReason": "Direct threat to human life; fall and drowning hazard.",
+        "detectedIssues": [
+          "Missing heavy duty SFRC manhole cover",
+          "Hazardous cavity exposed"
+        ],
+        "evidenceAssessment": {
+          "issueDetected": "Open stormwater chamber",
+          "confidence": 0.98,
+          "observations": [
+            "Chamber diameter 600mm completely unshielded"
+          ],
+          "uncertainDetails": []
+        },
+        "resourcePlan": {
+          "materials": [
+            {
+              "item": "Heavy-Duty SFRC Manhole Cover & Frame (Class MD)",
+              "quantity": "1 Set",
+              "unitCost": 3500,
+              "totalCost": 3500
+            },
+            {
+              "item": "Rapid-setting high early strength cement mortar",
+              "quantity": "2 Bags",
+              "unitCost": 550,
+              "totalCost": 1100
+            }
+          ],
+          "manpower": [
+            {
+              "role": "Mason & Safety Crew",
+              "count": 2,
+              "estimatedHours": 3,
+              "hourlyRate": 200,
+              "totalCost": 1200
+            }
+          ],
+          "totalEstimatedCost": 5800,
+          "calculationExplanation": "Immediate replacement under municipal emergency schedule.",
+          "proposedTimelineDays": 1,
+          "disclaimer": "AI-generated suggestion."
+        },
+        "departmentRecommendation": {
+          "departmentName": "Water Supply & Sewerage",
+          "departmentCode": "WATER",
+          "confidence": 0.99,
+          "reason": "Sewerage board manhole asset"
+        }
+      },
+      "history": [
+        {
+          "status": "Submitted",
+          "updatedBy": "6b067139b64e2a7513166311",
+          "role": "citizen",
+          "comment": "Emergency report filed",
+          "timestamp": "2026-11-24T01:25:13.738Z"
+        },
+        {
+          "status": "Assigned",
+          "updatedBy": "6b067138b3060f81ef56d8d2",
+          "role": "admin",
+          "comment": "Assigned to AEE Ananya Sen",
+          "timestamp": "2026-11-24T03:25:13.738Z"
+        },
+        {
+          "status": "Escalated",
+          "updatedBy": "6b067138b3060f81ef56d8d2",
+          "role": "admin",
+          "comment": "Escalated: SLA breached for high-risk hazard",
+          "timestamp": "2026-11-25T01:25:13.738Z"
+        }
+      ],
+      "createdAt": "2026-11-24T01:25:13.738Z",
+      "updatedAt": "2026-11-25T05:25:13.738Z"
+    }
+  ]
+}

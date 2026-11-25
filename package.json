@@ -1,0 +1,23 @@
+{
+  "name": "supportx-ai",
+  "version": "1.0.0",
+  "description": "SupportX AI - AI-Powered Customer Support & Sales Agent Platform (Theme 8)",
+  "main": "server/src/server.js",
+  "scripts": {
+    "server": "npm run start --prefix server",
+    "client": "npm run dev --prefix client",
+    "build:client": "npm run build --prefix client",
+    "seed": "npm run seed --prefix server",
+    "install:all": "npm install --prefix server ; npm install --prefix client"
+  },
+  "keywords": [
+    "ai-agents",
+    "customer-support",
+    "sales-agent",
+    "gemini",
+    "multi-agent",
+    "ecommerce"
+  ],
+  "author": "SupportX AI Team",
+  "license": "ISC"
+}
