@@ -1,0 +1,43 @@
+# ==============================================================================
+# SupportX AI - Render Infrastructure as Code (render.yaml Blueprint)
+# Theme 8: Customer Support & Sales Agents
+# Docs: https://render.com/docs/blueprint-spec
+# ==============================================================================
+
+services:
+  # ============================================================================
+  # OPTION A: Unified Full-Stack Web Service (Recommended for Render Free Tier)
+  # Express serves the REST API and the React production build on a single domain.
+  # ============================================================================
+  - type: web
+    name: supportx-ai
+    runtime: node
+    plan: free
+    region: oregon # or frankfurt, singapore, ohio
+    branch: main
+    buildCommand: npm run render:build
+    startCommand: npm run render:start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      # Supabase Cloud Database credentials
+      - key: SUPABASE_URL
+        value: https://kvhwqbwuelurzrsulsaf.supabase.co
+      - key: SUPABASE_ANON_KEY
+        sync: false # Set in Render Dashboard or prompt during blueprint setup
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      # Google Gemini API Key for multi-agent reasoning
+      - key: GEMINI_API_KEY
+        sync: false # Optional; built-in domain intelligence activates if omitted
+      # Optional external MongoDB (if not provided, built-in persistent engine is used)
+      - key: MONGODB_URI
+        sync: false
